@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-11-23T14:01:51.442539+00:00",
+  "generated_at": "2026-11-23T14:10:24.895265+00:00",
   "sources": [
     "store",
-    "avito_items"
+    "avito_items",
+    "avito_stats"
   ],
   "freshness": {
     "store": "fresh",
     "avito_items": "fresh",
-    "avito_stats": "error"
+    "avito_stats": "fresh"
   },
   "store_products_count": 1539,
   "avito_items_count": 454,
@@ -10243,8 +10244,6 @@
     }
   ],
   "new_recommendations": [],
-  "warnings": [
-    "Авито, статистика: HTTP 429 from api.avito.ru"
-  ],
+  "warnings": [],
   "notices": []
 }
