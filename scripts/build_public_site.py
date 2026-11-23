@@ -86,6 +86,42 @@ def load_json(path: Path) -> dict[str, Any]:
         return {}
 
 
+def load_latest_ai_review() -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    review_files = sorted(Path("ai-reviews").glob("*.json"))
+    if not review_files:
+        return {}, []
+    review = load_json(review_files[-1])
+    recommendations: list[dict[str, Any]] = []
+    for finding in review.get("recommendations", []):
+        if not isinstance(finding, dict):
+            continue
+        examples = finding.get("examples") if isinstance(finding.get("examples"), list) else []
+        source = "avito" if finding.get("scope") == "avito" else "store"
+        targets = examples or [{}]
+        for example in targets:
+            if not isinstance(example, dict):
+                continue
+            title = text(example.get("title") or example.get("family") or finding.get("title"), 300)
+            recommendations.append({
+                "source": "ai",
+                "item_source": source,
+                "item_id": text(example.get("item_id"), 100),
+                "title": title or "AI-рекомендация",
+                "url": safe_url(example.get("url")),
+                "severity": finding.get("severity") if finding.get("severity") in {"high", "medium", "low"} else "low",
+                "code": text(finding.get("id"), 100),
+                "message": text(finding.get("message"), 500),
+                "recommendation": text(finding.get("action"), 700),
+            })
+    return {
+        "generated_at": text(review.get("generated_at"), 80),
+        "source": review.get("source", {}),
+        "metrics": review.get("metrics", {}),
+        "recommendations_count": len(recommendations),
+        "report_file": review_files[-1].name,
+    }, recommendations
+
+
 def build(data_dir: Path) -> dict[str, Any]:
     state = load_json(data_dir / "state.json")
     report = load_json(data_dir / "report.json")
@@ -97,6 +133,8 @@ def build(data_dir: Path) -> dict[str, Any]:
     avito_items = [safe_avito(x) for x in avito_raw if isinstance(x, dict)]
     stats = [x for x in stats_raw if isinstance(x, dict)]
     recommendations = [safe_recommendation(x) for x in recs_raw if isinstance(x, dict)]
+    ai_review, ai_recommendations = load_latest_ai_review()
+    recommendations.extend(ai_recommendations)
     views, contacts = total(stats, "views"), total(stats, "contacts")
     metrics = {
         "views": views,
@@ -124,6 +162,7 @@ def build(data_dir: Path) -> dict[str, Any]:
     return {
         "generated_at": report.get("generated_at") or state.get("generated_at"),
         "freshness": report.get("freshness", {}),
+        "ai_review": ai_review,
         "warnings_count": len(report.get("warnings", [])),
         "notices_count": len(report.get("notices", [])),
         "counts": {
