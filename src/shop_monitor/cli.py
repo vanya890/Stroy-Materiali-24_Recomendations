@@ -179,7 +179,21 @@ def run_monitor(config: dict[str, Any], source: str, notify: bool, data_dir: str
             print("Telegram не отправлен: TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID не настроены.", file=sys.stderr)
         else:
             try:
-                notification_report = {**report, "recommendations": new_recommendations}
+                ranked_notifications = sorted(
+                    new_recommendations,
+                    key=lambda item: {"high": 0, "medium": 1, "low": 2}.get(
+                        str(item.get("severity", "low")).lower(), 3
+                    ),
+                )
+                notification_report = {
+                    **report,
+                    "recommendations": ranked_notifications[:20],
+                }
+                if len(ranked_notifications) > 20:
+                    notification_report["notices"] = [
+                        *notification_report.get("notices", []),
+                        f"В Telegram показаны 20 наиболее приоритетных рекомендаций из {len(ranked_notifications)} новых. Полный список находится в отчёте GitHub Actions.",
+                    ]
                 send_message(telegram["bot_token"], telegram["chat_id"], report_markdown(notification_report))
                 print(f"Telegram: отправлено новых рекомендаций: {len(new_recommendations)}.")
             except ApiError as exc:
