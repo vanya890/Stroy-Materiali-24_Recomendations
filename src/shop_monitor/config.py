@@ -31,7 +31,8 @@ def load_config(path: str | Path | None = None) -> dict[str, Any]:
 
     store["base_url"] = os.getenv("STORE_API_BASE_URL", store.get("base_url", "")).rstrip("/")
     store["token"] = os.getenv("STORE_API_TOKEN", "")
-    store["enabled"] = _env_bool("STORE_ENABLED", bool(store["base_url"]))
+    store["feed_url"] = os.getenv("STORE_FEED_URL", store.get("feed_url", ""))
+    store["enabled"] = _env_bool("STORE_ENABLED", bool(store["feed_url"] or store["base_url"]))
 
     avito["client_id"] = os.getenv("AVITO_CLIENT_ID", "")
     avito["client_secret"] = os.getenv("AVITO_CLIENT_SECRET", "")
