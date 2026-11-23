@@ -3,7 +3,7 @@ name: Store and Avito Monitor
 on:
   push:
     branches: [main]
-    paths: [".github/workflows/monitor.yml", "pyproject.toml", "src/shop_monitor/**", "tests/**"]
+    paths: [".github/workflows/monitor.yml", "pyproject.toml", "src/**", "tests/**"]
   workflow_dispatch:
     inputs:
       source:
