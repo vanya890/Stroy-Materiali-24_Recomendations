@@ -67,7 +67,7 @@ def test_insales_feed_supports_vendor_model_offer():
 def test_feed_without_offers_is_reported_as_format_error():
     client = ShopFeedClient({"feed_url": "https://example.test/feed.xml"})
     with patch("shop_monitor.integrations.shop_feed.urllib.request.urlopen", return_value=FakeResponse(b"<root/>")):
-        with pytest.raises(ApiError, match="no <offer>"):
+        with pytest.raises(ApiError, match="neither YML <offer>"):
             client.fetch_products()
 
 
