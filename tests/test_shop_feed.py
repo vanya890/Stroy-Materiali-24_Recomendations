@@ -74,3 +74,39 @@ def test_feed_without_offers_is_reported_as_format_error():
 def test_feed_requires_https():
     with pytest.raises(ApiError, match="HTTPS"):
         ShopFeedClient({"feed_url": "http://example.test/feed.xml"})
+
+
+
+def test_google_merchant_rss_feed_maps_product_fields_and_extra_images():
+    xml = """<?xml version="1.0" encoding="UTF-8"?>
+    <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
+      <channel>
+        <title>Stroy Materiali 24</title>
+        <item>
+          <g:id>sku-777</g:id>
+          <g:title>Цементная смесь 25 кг</g:title>
+          <link>https://stroy-materiali-24.ru/product/cement</link>
+          <description>Сухая строительная смесь</description>
+          <g:price>650 RUB</g:price>
+          <g:image_link>https://cdn.example/main.jpg</g:image_link>
+          <g:additional_image_link>https://cdn.example/side.jpg</g:additional_image_link>
+          <g:availability>in stock</g:availability>
+          <g:product_type>Строительные смеси</g:product_type>
+          <g:mpn>SKU-777</g:mpn>
+        </item>
+      </channel>
+    </rss>""".encode("utf-8")
+    client = ShopFeedClient({"feed_url": "https://example.test/feed.xml"})
+
+    with patch("shop_monitor.integrations.shop_feed.urllib.request.urlopen", return_value=FakeResponse(xml)):
+        products = client.fetch_products()
+
+    assert len(products) == 1
+    assert products[0]["id"] == "sku-777"
+    assert products[0]["title"] == "Цементная смесь 25 кг"
+    assert products[0]["price"] == "650 RUB"
+    assert products[0]["image_count"] == 2
+    assert products[0]["url"] == "https://stroy-materiali-24.ru/product/cement"
+    assert products[0]["status"] == "in stock"
+    assert products[0]["category"] == "Строительные смеси"
+    assert products[0]["sku"] == "SKU-777"
