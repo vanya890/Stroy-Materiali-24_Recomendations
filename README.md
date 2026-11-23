@@ -14,7 +14,7 @@
 
 ## Быстрый старт
 
-Скопируйте `config/settings.example.toml` в `config/settings.toml`, настройте адаптер сайта под реальный API CMS и добавьте учётные данные в GitHub Actions Secrets. Подробная инструкция: [`docs/SETUP.md`](docs/SETUP.md).
+Сайт подключён через публичный XML/YML-фид InSales `https://stroy-materiali-24.ru/marketplace/101267.xml`; отдельный API-токен магазина не требуется. Для Авито и Telegram добавьте учётные данные в GitHub Actions Secrets. Подробная инструкция: [`docs/SETUP.md`](docs/SETUP.md).
 
 Локальная проверка:
 
@@ -31,6 +31,6 @@ python -m pytest -q
 | GitHub Actions | Настроены CI, расписание и ручной запуск |
 | Telegram | Клиент готов; нужны токен бота и ID чата |
 | Авито | Read-only адаптер подготовлен; нужны API credentials и сверка scopes/схемы статистики |
-| Сайт магазина | Универсальный REST адаптер; нужен URL/формат API конкретной CMS |
+| Сайт магазина | InSales XML/YML feed adapter; настроен указанный marketplace feed |
 
 Проект не выполняет автоматическое редактирование карточек и объявлений. Для управления контентом Авито через Автозагрузку потребуется отдельный фид и проверка схемы каталога.
