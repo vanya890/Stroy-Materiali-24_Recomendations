@@ -16,5 +16,5 @@ test = ["pytest>=8.0"]
 [project.scripts]
 shop-monitor = "shop_monitor.cli:main"
 
-[tool.setuptoots.packages.find]
+[tool.setuptools.packages.find]
 where = ["src"]
