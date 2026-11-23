@@ -65,7 +65,7 @@ jobs:
       - name: Run monitoring
         env:
           MONITOR_SOURCE: ${{ github.event.inputs.source || 'all' }}
-          SEND_TELEGRAM: ${{ github.event_name == 'schedule' || github.event_name == 'push' || github.event.inputs.send_telegram == 'true' }}
+          SEND_TELEGRAM: ${{ github.event_name == 'schedule' || github.event.inputs.send_telegram == 'true' }}
         run: |
           set -euo pipefail
           NOTIFY_FLAG=""
