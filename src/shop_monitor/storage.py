@@ -24,7 +24,7 @@ def save_state(data_dir: str | Path, state: dict[str, Any]) -> None:
     state_path.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
     daily = root / "snapshots" / datetime.now(timezone.utc).strftime("%Y-%m-%d")
     daily.mkdir(parents=True, exist_ok=True)
-    (daily / "snapshot.json").write_text(json.dumps(state, ensure_asckii=False, indent=2), encoding="utf-8")
+    (daily / "snapshot.json").write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def save_report(data_dir: str | Path, report: dict[str, Any]) -> None:
@@ -35,7 +35,7 @@ def save_report(data_dir: str | Path, report: dict[str, Any]) -> None:
 
 def report_markdown(report: dict[str, Any]) -> str:
     lines = [
-        "# Отчёт мониторинг качестванные разание сообщения 24",
+        "# Отчёт мониторинга Stroy Materiali 24",
         "",
         f"- Время: {report.get('generated_at', 'неизвестно')}",
         f"- Источники: {', '.join(report.get('sources', [])) or 'нет данных'}",
@@ -68,5 +68,5 @@ def report_markdown(report: dict[str, Any]) -> str:
             lines.append(f"- Ссылка: {rec['url']}")
         lines.append("")
     if not report.get("recommendations"):
-        lines.append("Problems were not detected under the current rules.")
+        lines.append("Проблем, соответствующих заданным правилам, не обнаружено.")
     return "\n".join(lines).rstrip() + "\n"
