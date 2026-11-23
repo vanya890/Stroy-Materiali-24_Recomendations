@@ -3,7 +3,7 @@ name: Store and Avito Monitor
 on:
   push:
     branches: [main]
-    paths: [".github/workflows/monitor.yml", "pyproject.toml"]
+    paths: [".github/workflows/monitor.yml", "pyproject.toml", "src/shop_monitor/**"]
   workflow_dispatch:
     inputs:
       source:
@@ -78,6 +78,7 @@ jobs:
           name: shop-monitor-report-${{ github.run_id }}
           path: .runtime-data/
           retention-days: 30
+          include-hidden-files: true
       - name: Stage history outside the checkout
         if: success() && hashFiles('.runtime-data/state.json') != ''
         run: |
