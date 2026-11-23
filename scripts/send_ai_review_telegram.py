@@ -11,19 +11,33 @@ from urllib.request import Request, urlopen
 def main() -> int:
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
-    report_path = Path(sys.argv[1] if len(sys.argv) > 1 else "ai-reviews/latest.json")
+    if len(sys.argv) > 1:
+        report_path = Path(sys.argv[1])
+    else:
+        candidates = []
+        for path in Path("ai-reviews").glob("*.json"):
+            try:
+                item = json.loads(path.read_text(encoding="utf-8"))
+                candidates.append((str(item.get("generated_at") or ""), path))
+            except (OSError, json.JSONDecodeError):
+                continue
+        if not candidates:
+            raise SystemExit("No AI review JSON reports found.")
+        report_path = max(candidates, key=lambda item: (item[0], item[1].name))[1]
     if not token or not chat_id:
         raise SystemExit("Telegram credentials are not configured.")
     report = json.loads(report_path.read_text(encoding="utf-8"))
     source = report.get("source", {})
     metrics = report.get("metrics", {})
     findings = report.get("recommendations", [])
+    content_reviews = report.get("product_reviews", [])
     lines = [
         "🤖 AI-анализ каталога Stroy Materiali 24",
         f"Дата: {report.get('generated_at', '—')}",
         f"Снимок: {source.get('snapshot_generated_at', '—')}",
         f"Товаров: {source.get('store_products', '—')} · объявлений Авито: {source.get('avito_ads', '—')}",
         f"AI-рекомендаций: {len(findings)}",
+        f"Готовых описаний для копирования: {len(content_reviews)}",
         "",
     ]
     for index, item in enumerate(findings[:12], 1):
@@ -42,6 +56,13 @@ def main() -> int:
             if example.get("url"):
                 lines.append(str(example["url"]))
         lines.append("")
+    if content_reviews:
+        lines.extend(["", "✍️ Готовые редакции карточек:"])
+        for item in content_reviews[:8]:
+            lines.append(f"• {item.get('recommended_title') or item.get('title', 'Товар')} (ID {item.get('item_id', '—')})")
+        if len(content_reviews) > 8:
+            lines.append(f"Ещё готовых описаний: {len(content_reviews) - 8}.")
+        lines.append("Полные тексты, SEO-поля и кнопки копирования доступны в панели.")
     if len(findings) > 12:
         lines.append(f"Ещё рекомендаций: {len(findings) - 12}. Полный список на GitHub Pages.")
     lines.extend(["", "Панель: https://vanya890.github.io/Stroy-Materiali-24_Recomendations/"])
