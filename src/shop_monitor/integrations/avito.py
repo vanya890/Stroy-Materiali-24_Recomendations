@@ -102,13 +102,21 @@ class AvitoClient:
                 break
         normalized = []
         for item in items:
+            images = _first(item, "images", "image_urls", "pictures")
+            if not isinstance(images, list):
+                images = []
+            attributes = _first(item, "attributes", "params", "characteristics")
             normalized.append({
                 "id": _first(item, "id", "item_id", "itemId"),
                 "title": _first(item, "title", "name"),
+                "description": _first(item, "description", "text", "body"),
                 "price": _first(item, "price"),
                 "url": _first(item, "url", "item_url"),
                 "status": _first(item, "status", "status_name"),
                 "category": _first(item, "category", "category_name"),
+                "images": images,
+                "image_count": len(images),
+                "attributes": attributes,
                 "source": "avito",
             })
         return normalized
