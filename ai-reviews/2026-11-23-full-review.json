@@ -1,0 +1,176 @@
+{
+  "generated_at": "2026-11-23",
+  "source": {
+    "workflow_run_id": 45191431802,
+    "snapshot_generated_at": "2026-11-23T14:10:24.895265+00:00",
+    "store_products": 1539,
+    "avito_ads": 454
+  },
+  "metrics": {
+    "products_with_description": 1506,
+    "products_without_description": 33,
+    "descriptions_under_80_chars": 71,
+    "median_description_length": 431,
+    "mean_description_length": 577,
+    "duplicate_description_groups_3plus": 35,
+    "products_in_duplicate_groups": 224,
+    "avito_ads_with_description": 0
+  },
+  "recommendations": [
+    {
+      "id": "store_missing_descriptions",
+      "severity": "high",
+      "scope": "store",
+      "affected_count": 33,
+      "title": "Заполнить пустые описания",
+      "message": "У 33 карточек отсутствует описание.",
+      "action": "Создать тексты по подтверждённым сведениям с упаковки, паспорта или документации производителя.",
+      "examples": [
+        {
+          "item_id": "532639966",
+          "title": "Кисть плоская 100 мм",
+          "url": "https://stroy-materiali-24.ru/product/kist-100?variant_id=532639966"
+        },
+        {
+          "item_id": "532640717",
+          "title": "ПВА-10 строительный",
+          "url": "https://stroy-materiali-24.ru/product/pva-10-stroitelnyy?variant_id=532640717"
+        },
+        {
+          "item_id": "532641045",
+          "title": "Клей Litokol K-55",
+          "url": "https://stroy-materiali-24.ru/product/kley-litokol-k-55?variant_id=532641045"
+        }
+      ]
+    },
+    {
+      "id": "store_spelling_grammar",
+      "severity": "high",
+      "scope": "store",
+      "title": "Исправить повторяющиеся орфографические ошибки",
+      "message": "Повторяются ошибки: «отверствий», «металических», «корозии», «пряиоугольной», «поопилов», «диформацию», «поопиток».",
+      "action": "Вычитать тексты, исправить подтверждённые ошибки, проверить спорные термины по первоисточнику.",
+      "examples": [
+        {
+          "item_id": "564753260",
+          "title": "Коронка по стеклу и керамике",
+          "url": "https://stroy-materiali-24.ru/product/koronka-po-steklu-i-keramike-s-tsentruyuschem-sverlom-d20-mm?variant_id=564753260"
+        },
+        {
+          "item_id": "564583567",
+          "title": "Грунт ГФ 0.21",
+          "url": "https://stroy-materiali-24.ru/product/grunt-gf-021-19kg-seryy?variant_id=564583567"
+        },
+        {
+          "item_id": "566055250",
+          "title": "Пильный диск 125 мм",
+          "url": "https://stroy-materiali-24.ru/product/pilnyy-disk-12524-t2223?variant_id=566055250"
+        }
+      ]
+    },
+    {
+      "id": "store_duplicate_variant_copy",
+      "severity": "medium",
+      "scope": "store",
+      "affected_count": 224,
+      "title": "Адаптировать повторяющиеся описания под варианты",
+      "message": "35 текстов встречаются минимум в трёх карточках.",
+      "action": "Добавить подтверждённые параметры конкретного варианта: оттенок, номер цвета, диаметр, длину, фасовку или размер.",
+      "examples": [
+        {
+          "family": "Колеры ПалИж",
+          "count": 30
+        },
+        {
+          "family": "Перо по дереву",
+          "count": 21
+        },
+        {
+          "family": "Эмаль ПФ-115",
+          "count": 14
+        },
+        {
+          "family": "Стальной уголок",
+          "count": 14
+        },
+        {
+          "family": "Шпатлёвка GOL wood",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "store_url_title_mismatch",
+      "severity": "medium",
+      "scope": "store",
+      "affected_count": 1,
+      "title": "Проверить URL лампы 200 Вт",
+      "message": "Название и описание указывают 200 Вт, slug URL содержит 300 Вт.",
+      "action": "Проверить, что ссылка открывает именно вариант 200 Вт; при необходимости исправить URL.",
+      "examples": [
+        {
+          "item_id": "567851684",
+          "title": "Лампа накаливания 200 вт",
+          "url": "https://stroy-materiali-24.ru/product/lampa-nakalivaniya-300-vt?variant_id=567851684"
+        }
+      ]
+    },
+    {
+      "id": "store_short_descriptions",
+      "severity": "medium",
+      "scope": "store",
+      "affected_count": 71,
+      "title": "Дополнить короткие описания",
+      "message": "71 описание короче 80 символов; некоторые тексты повторяют название или сообщают один параметр.",
+      "action": "Добавлять назначение, совместимость, материал, размеры и применение только по подтверждённым данным.",
+      "examples": [
+        {
+          "item_id": "567851553",
+          "title": "Лампа накаливания 100 Вт",
+          "url": "https://stroy-materiali-24.ru/product/lampa-nakalivaniya-100-vt?variant_id=567851553"
+        },
+        {
+          "item_id": "567852028",
+          "title": "Вилка электрическая",
+          "url": "https://stroy-materiali-24.ru/product/vilka-elektricheskaya?variant_id=567852028"
+        },
+        {
+          "item_id": "579219838",
+          "title": "Угол ПВХ 20×20×3000 мм",
+          "url": "https://stroy-materiali-24.ru/product/ugol-pvh-pryamoy-20203000-mm?variant_id=579219838"
+        }
+      ]
+    },
+    {
+      "id": "avito_title_specificity",
+      "severity": "medium",
+      "scope": "avito",
+      "affected_count": 43,
+      "title": "Уточнить общие заголовки Авито",
+      "message": "43 заголовка короче 16 символов; среди них есть недостаточно конкретные.",
+      "action": "Добавлять бренд, тип, размер, фасовку и назначение только при подтверждении.",
+      "examples": [
+        {
+          "item_id": "8589107472",
+          "title": "Наливной пол",
+          "url": "https://www.avito.ru/moskovskaya_oblast_krasnogorsk/remont_i_stroitelstvo/nalivnoy_pol_8589107472"
+        },
+        {
+          "item_id": "8578922164",
+          "title": "Пенопласт 50 мм",
+          "url": "https://www.avito.ru/moskva/remont_i_stroitelstvo/penoplast_50_mm_8578922164"
+        }
+      ]
+    },
+    {
+      "id": "avito_description_access",
+      "severity": "high",
+      "scope": "avito",
+      "affected_count": 454,
+      "title": "Получить полные тексты объявлений Авито",
+      "message": "В текущем снимке отсутствуют описания и характеристики всех 454 объявлений.",
+      "action": "Проверить публичные страницы или альтернативный источник текста и сохранять статус извлечения."
+    }
+  ],
+  "note": "Товары и объявления не редактировались; неизвестные характеристики не предполагались."
+}
