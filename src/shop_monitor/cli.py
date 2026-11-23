@@ -173,14 +173,19 @@ def run_monitor(config: dict[str, Any], source: str, notify: bool, data_dir: str
     print(markdown)
     if warnings:
         print("\nНекоторые API-источники не удалось обновить. Последний успешный снимок сохранён.", file=sys.stderr)
-    if notify and (new_recommendations or warnings):
+    if notify:
         telegram = config.get("telegram", {})
         if not telegram.get("bot_token") or not telegram.get("chat_id"):
             print("Telegram не отправлен: TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID не настроены.", file=sys.stderr)
         else:
             try:
+                # Always send a report when explicitly requested. On the first
+                # run after configuration, all recommendations may already be
+                # present in history, so a new-recommendations-only gate would
+                # silently suppress the very first delivery confirmation.
+                selected_recommendations = new_recommendations or recommendations
                 ranked_notifications = sorted(
-                    new_recommendations,
+                    selected_recommendations,
                     key=lambda item: {"high": 0, "medium": 1, "low": 2}.get(
                         str(item.get("severity", "low")).lower(), 3
                     ),
@@ -189,18 +194,24 @@ def run_monitor(config: dict[str, Any], source: str, notify: bool, data_dir: str
                     **report,
                     "recommendations": ranked_notifications[:20],
                 }
+                if not new_recommendations:
+                    notification_report["notices"] = [
+                        *notification_report.get("notices", []),
+                        "Новых рекомендаций с прошлого запуска нет. Ниже показаны текущие активные рекомендации.",
+                    ]
                 if len(ranked_notifications) > 20:
                     notification_report["notices"] = [
                         *notification_report.get("notices", []),
-                        f"В Telegram показаны 20 наиболее приоритетных рекомендаций из {len(ranked_notifications)} новых. Полный список находится в отчёте GitHub Actions.",
+                        f"В Telegram показаны 20 наиболее приоритетных рекомендаций из {len(ranked_notifications)}. Полный список находится в отчёте GitHub Actions.",
                     ]
                 send_message(telegram["bot_token"], telegram["chat_id"], report_markdown(notification_report))
-                print(f"Telegram: отправлено новых рекомендаций: {len(new_recommendations)}.")
+                print(
+                    f"Telegram: отчёт отправлен; новых рекомендаций: {len(new_recommendations)}, "
+                    f"показано: {min(len(ranked_notifications), 20)}."
+                )
             except ApiError as exc:
                 print(f"Telegram: ошибка отправки ({exc}).", file=sys.stderr)
                 return 1
-    elif notify:
-        print("Telegram: новых рекомендаций нет, повторное уведомление пропущено.")
     return 0 if sources or not warnings else 2
 
 
