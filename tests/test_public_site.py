@@ -32,6 +32,7 @@ def test_public_dataset_includes_latest_copy_ready_product_review(tmp_path, monk
                 "meta_description": "Описание клея.",
                 "search_terms": ["клей плиточный"],
                 "search_aliases": ["tile adhesive"],
+                "alternative_titles": ["Клей для плитки"],
                 "editorial_notes": "Не добавлять расход без источника.",
                 "confidence": "high",
                 "private_token": "must-not-leak",
@@ -51,5 +52,6 @@ def test_public_dataset_includes_latest_copy_ready_product_review(tmp_path, monk
     draft = payload["ai_content_reviews"][0]
     assert draft["description_markdown"].startswith("## Назначение")
     assert draft["search_aliases"] == ["tile adhesive"]
+    assert draft["alternative_titles"] == ["Клей для плитки"]
     assert "private_token" not in json.dumps(payload, ensure_ascii=False)
     assert "must-not-leak" not in json.dumps(payload, ensure_ascii=False)
