@@ -32,7 +32,7 @@ def test_insales_yml_feed_maps_offer_fields_and_multiple_pictures():
           <description>Описание строительного материала</description>
         </offer>
       </offers></shop>
-    </yml_catalog>"""
+    </yml_catalog>""".encode("utf-8")
     client = ShopFeedClient({"feed_url": "https://example.test/feed.xml"})
 
     with patch("shop_monitor.integrations.shop_feed.urllib.request.urlopen", return_value=FakeResponse(xml)):
