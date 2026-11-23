@@ -1,0 +1,49 @@
+[monitoring]
+lookback_days = 7
+minimum_views_for_conversion_alert = 30
+low_contact_conversion_percent = 1.0
+
+[store]
+enabled = false
+# Configure STORE_API_BASE_URL and STORE_API_TOKEN as GitHub Actions secrets.
+# This connector expects a JSON REST endpoint. Adapt items_path/response_key and
+# field_map to the actual CMS API before enabling it.
+items_path = "/api/products"
+response_key = "items"
+page_parameter = "page"
+page_size_parameter = "limit"
+page_size = 100
+max_pages = 20
+
+[store.field_map]
+id = "id"
+title = "name"
+description = "description"
+price = "price"
+images = "images"
+url = "url"
+status = "status"
+category = "category"
+sku = "sku"
+
+[avito]
+enabled = true
+api_base_url = "https://api.avito.ru"
+# Optional. If omitted, the adapter resolves it through /core/v1/accounts/self.
+# Set AVITO_USER_ID as a GitHub Actions secret if account-self is unavailable.
+page_size = 100
+max_pages = 20
+stats_path = "/stats/v2/accounts/{user_id}/items"
+# Avito Stats API v2 request. The registered application must have the
+# corresponding statistics scope. `grouping = "item"` gives one row per ad.
+[avito.stats_request]
+grouping = "item"
+limit = 1000
+offset = 0
+metrics = ["views", "contacts", "favorites", "impressions"]
+
+[quality]
+minimum_description_length = 80
+minimum_images = 2
+require_price = true
+require_title = true
