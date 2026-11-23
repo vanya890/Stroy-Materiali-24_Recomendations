@@ -86,7 +86,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/monitor-data"
           cp -a .runtime-data/. "$RUNNER_TEMP/monitor-data/"
       - name: Persist history in monitoring-data branch
-        if: success() && hashFiles('.runtime-data/state.json') != ''
+        if: always() && hashFiles('.runtime-data/state.json') != ''
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
