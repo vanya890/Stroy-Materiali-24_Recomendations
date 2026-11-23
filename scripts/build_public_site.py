@@ -14,7 +14,7 @@ def text(value: Any, limit: int = 500) -> str:
     if value is None:
         return ""
     value = html.unescape(re.sub(r"<[^>]*>", " ", str(value)))
-    return re.sub(r"\\s+", " ", value).strip()[:limit]
+    return re.sub(r"\s+", " ", value).strip()[:limit]
 
 
 def safe_url(value: Any) -> str | None:
