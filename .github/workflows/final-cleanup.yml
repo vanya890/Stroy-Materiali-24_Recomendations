@@ -1,0 +1,25 @@
+name: Final maintenance branch cleanup
+
+on:
+  push:
+    branches:
+      - maintenance/cleanup-20261123
+    paths:
+      - ".maintenance/final-cleanup.json"
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Remove the temporary maintenance branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api --method DELETE "repos/$GH_REPO/git/refs/heads/maintenance/cleanup-20261123"
+          echo "Temporary maintenance branch removed."
