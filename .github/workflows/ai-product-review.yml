@@ -1,0 +1,55 @@
+name: AI Product Review Data Export
+
+on:
+  workflow_dispatch:
+    inputs:
+      request:
+        description: Review request identifier
+        required: false
+        default: manual
+        type: string
+  push:
+    branches:
+      - "ai-review-request/**"
+    paths:
+      - "ai-review/request.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-product-review-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  export-review-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout tools
+        uses: actions/checkout@v4
+      - name: Checkout latest monitoring snapshot
+        uses: actions/checkout@v4
+        with:
+          ref: monitoring-data
+          path: monitoring-data
+          sparse-checkout: data/state.json
+          sparse-checkout-cone-mode: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Export product and Avito review input
+        run: |
+          set -euo pipefail
+          python scripts/export_ai_review_data.py \
+            --state monitoring-data/data/state.json \
+            --request ai-review/request.json \
+            --output review-input
+      - name: Upload review input
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai-product-review-input-${{ github.run_id }}
+          path: review-input/
+          if-no-files-found: error
+          retention-days: 14
