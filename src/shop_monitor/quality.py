@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from typing import Any
 
 
@@ -7,7 +8,9 @@ def _number(value: Any) -> float | None:
     try:
         if value is None or value == "":
             return None
-        return float(str(value).replace(" ", "").replace(",", "."))
+        normalized = str(value).replace(" ", "").replace(",", ".")
+        match = re.search(r"[-+]?\\d+(?:\\.\\d+)?", normalized)
+        return float(match.group(0)) if match else None
     except (TypeError, ValueError):
         return None
 
