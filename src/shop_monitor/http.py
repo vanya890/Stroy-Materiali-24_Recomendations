@@ -42,14 +42,25 @@ def request_json(
                     return {}
                 return json.loads(raw.decode("utf-8"))
         except urllib.error.HTTPError as exc:
-            # Keep response bodies out of logs: third-party APIs may echo user data.
+            # Keep response bodies out of logs except for a short, structured API error description.
             if exc.code in {429, 500, 502, 503, 504} and attempt < retries:
                 retry_after = exc.headers.get("Retry-After", "")
                 delay = int(retry_after) if retry_after.isdigit() else 2 ** attempt
                 time.sleep(min(delay, 15))
                 continue
-            # Do not include request headers or credentials in the exception.
-            raise ApiError(f"HTTP {exc.code} from {urllib.parse.urlsplit(url).netloc}", exc.code) from None
+            # API descriptions help diagnose permission errors; never log raw bodies or request credentials.
+            detail = ""
+            try:
+                payload = json.loads(exc.read(4096).decode("utf-8", errors="replace"))
+                if isinstance(payload, dict):
+                    detail = payload.get("description") or payload.get("error_description") or payload.get("message") or ""
+            except (json.JSONDecodeError, OSError):
+                pass
+            detail = " ".join(str(detail).split())[:240]
+            suffix = f": {detail}" if detail else ""
+            raise ApiError(
+                f"HTTP {exc.code} from {urllib.parse.urlsplit(url).netloc}{suffix}", exc.code
+            ) from None
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
             if attempt < retries:
                 time.sleep(2 ** attempt)
