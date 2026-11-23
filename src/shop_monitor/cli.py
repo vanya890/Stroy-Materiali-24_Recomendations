@@ -182,7 +182,7 @@ def run_monitor(config: dict[str, Any], source: str, notify: bool, data_dir: str
                 return 1
     elif notify:
         print("Telegram: новых рекомендаций нет, повторное уведомление пропущено.")
-    return 0 if sources else 2
+    return 0 if sources or not warnings else 2
 
 
 def main() -> int:
