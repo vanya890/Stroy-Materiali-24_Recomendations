@@ -17,3 +17,19 @@ def test_complete_product_has_no_findings():
         {"minimum_description_length": 80, "minimum_images": 2, "require_price": True, "require_title": True},
     )
     assert findings == []
+
+
+def test_price_with_currency_suffix_is_numeric():
+    findings = evaluate_products(
+        [{"id": 2, "title": "Цемент", "description": "x" * 100, "price": "650 RUB", "image_count": 2}],
+        {"minimum_description_length": 80, "minimum_images": 2, "require_price": True, "require_title": True},
+    )
+    assert findings == []
+
+
+def test_price_with_thousands_separator_and_currency_is_numeric():
+    findings = evaluate_products(
+        [{"id": 3, "title": "Смесь", "description": "x" * 100, "price": "1 250,50 RUB", "image_count": 2}],
+        {"minimum_description_length": 80, "minimum_images": 2, "require_price": True, "require_title": True},
+    )
+    assert findings == []
