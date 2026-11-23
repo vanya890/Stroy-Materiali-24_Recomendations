@@ -27,6 +27,7 @@ jobs:
             "feature/ai-product-content-review"
             "work/ai-product-content-review"
             "work/monitoring-mvp"
+            "maintenance/cleanup-20261123"
           )
           for branch in "${branches[@]}"; do
             echo "Deleting reviewed obsolete branch: $branch"
