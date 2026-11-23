@@ -10,6 +10,7 @@ from typing import Any
 from .config import load_config
 from .http import ApiError
 from .integrations.avito import AvitoClient
+from .integrations.shop_feed import ShopFeedClient
 from .integrations.shop_rest import ShopRestClient
 from .integrations.telegram import send_message
 from .quality import evaluate_products
@@ -29,7 +30,8 @@ def _parser() -> argparse.ArgumentParser:
 
 def _doctor(config: dict[str, Any]) -> int:
     checks = {
-        "STORE_API_BASE_URL": bool(config["store"].get("base_url")),
+        "STORE_FEED_URL": bool(config["store"].get("feed_url")),
+        "STORE_API_BASE_URL (legacy REST)": bool(config["store"].get("base_url")),
         "STORE_API_TOKEN": bool(config["store"].get("token")),
         "AVITO_CLIENT_ID": bool(config["avito"].get("client_id")),
         "AVITO_CLIENT_SECRET": bool(config["avito"].get("client_secret")),
@@ -79,14 +81,17 @@ def run_monitor(config: dict[str, Any], source: str, notify: bool, data_dir: str
     if source in {"all", "store"}:
         if config["store"].get("enabled"):
             try:
-                products = ShopRestClient(config["store"]).fetch_products()
+                if config["store"].get("feed_url"):
+                    products = ShopFeedClient(config["store"]).fetch_products()
+                else:
+                    products = ShopRestClient(config["store"]).fetch_products()
                 sources.append("store")
                 freshness["store"] = "fresh"
             except ApiError as exc:
                 warnings.append(f"Магазин: {exc}")
                 freshness["store"] = "error"
         else:
-            notices.append("Магазин не подключён: настройте STORE_API_BASE_URL и адаптер CMS.")
+            notices.append("Магазин не подключён: настройте STORE_FEED_URL или REST API.")
             freshness["store"] = "not_configured"
 
     if source in {"all", "avito"}:
