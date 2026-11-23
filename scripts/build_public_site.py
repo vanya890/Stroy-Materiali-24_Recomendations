@@ -109,6 +109,7 @@ def safe_content_review(row: dict[str, Any]) -> dict[str, Any]:
         "original_title": text(row.get("original_title"), 300),
         "original_description": clean_markdown(row.get("original_description"), 12000),
         "recommended_title": text(row.get("recommended_title"), 300),
+        "alternative_titles": [text(x, 300) for x in row.get("alternative_titles", [])[:12] if x] if isinstance(row.get("alternative_titles"), list) else [],
         "description_markdown": clean_markdown(row.get("description_markdown"), 20000),
         "meta_title": text(row.get("meta_title"), 300),
         "meta_description": text(row.get("meta_description"), 500),
