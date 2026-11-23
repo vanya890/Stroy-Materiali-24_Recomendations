@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import urllib.error
+from collections import Counter
 import urllib.request
 import xml.etree.ElementTree as ET
 from typing import Any
@@ -74,9 +75,14 @@ class ShopFeedClient:
 
         offers = [node for node in root.iter() if _local_name(node.tag) == "offer"]
         if not offers:
+            tag_counts = Counter(_local_name(node.tag) for node in root.iter())
+            structure = ", ".join(f"{tag}={count}" for tag, count in tag_counts.most_common(18))
+            root_children = ", ".join(_local_name(node.tag) for node in list(root)[:12]) or "(none)"
             raise ApiError(
                 "XML is valid but contains no <offer> elements; "
-                f"content type: {content_type or 'unknown'}. Check the InSales export template."
+                f"root=<{_local_name(root.tag)}>, direct children=[{root_children}], "
+                f"tag counts=[{structure}], content type: {content_type or 'unknown'}. "
+                "Inspect the InSales export template."
             )
 
         products: list[dict[str, Any]] = []
