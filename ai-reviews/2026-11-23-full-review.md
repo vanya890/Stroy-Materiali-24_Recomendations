@@ -97,8 +97,8 @@ https://stroy-materiali-24.ru/product/lampa-nakalivaniya-300-vt?variant_id=56785
 43 названия короче 16 символов. Некоторые слишком общие:
 - [«Наливной пол», ID 8589107472](https://www.avito.ru/moskovskaya_oblast_krasnogorsk/remont_i_stroitelstvo/nalivnoy_pol_8589107472)
 - [«Пенопласт 50 мм», ID 8578922164](https://www.avito.ru/moskva/remont_i_stroitelstvo/penoplast_50_mm_8578922164)
-- [«Пенопласт 100 мм», ID 8575089060](https://www.avito.ru/moskva/remont_i_stroitelstvo/penoplast_100_mm_8575089060)
-- [«Пластификатор С-3», ID 8575224524](https://www.avito.ru/istra/remont_i_stroitelstvo/fasadnyy-uteplitel-pod-shtukaturku_8575224524)
+- [«Пенопласт 100 мм», ID 8563183111](https://www.avito.ru/moskva/remont_i_stroitelstvo/penoplast_100_mm_8563183111)
+- [«Пластификатор С-3», ID 8575224524](https://www.avito.ru/istra/remont_i_stroitelstvo/fasadnyy_uteplitel_pod_shtukaturku_8575224524)
 
 В заголовок можно добавлять бренд, тип, размер, фасовку и назначение, только если они подтверждены для этого объявления.
 
