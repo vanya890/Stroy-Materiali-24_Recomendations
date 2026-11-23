@@ -18,7 +18,7 @@ class FakeResponse(BytesIO):
 
 
 def test_insales_yml_feed_maps_offer_fields_and_multiple_pictures():
-    xml = b"""<?xml version="1.0" encoding="UTF-8"?>
+    xml = """<?xml version="1.0" encoding="UTF-8"?>
     <yml_catalog date="2026-11-23 10:00">
       <shop><name>Store</name><offers>
         <offer id="123" available="true">
@@ -49,12 +49,12 @@ def test_insales_yml_feed_maps_offer_fields_and_multiple_pictures():
 
 
 def test_insales_feed_supports_vendor_model_offer():
-    xml = b"""<yml_catalog><shop><offers>
+    xml = """<yml_catalog><shop><offers>
       <offer id="77" available="true">
         <vendor>Litokol</vendor><model>Cottage 25 kg</model>
         <price>650</price><picture>https://cdn.example/a.jpg</picture>
       </offer>
-    </offers></shop></yml_catalog>"""
+    </offers></shop></yml_catalog>""".encode("utf-8")
     client = ShopFeedClient({"feed_url": "https://example.test/feed.xml"})
 
     with patch("shop_monitor.integrations.shop_feed.urllib.request.urlopen", return_value=FakeResponse(xml)):
