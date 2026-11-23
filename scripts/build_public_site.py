@@ -86,19 +86,54 @@ def load_json(path: Path) -> dict[str, Any]:
         return {}
 
 
-def load_latest_ai_review() -> tuple[dict[str, Any], list[dict[str, Any]]]:
-    review_files = sorted(Path("ai-reviews").glob("*.json"))
-    if not review_files:
-        return {}, []
-    review = load_json(review_files[-1])
+def safe_content_review(row: dict[str, Any]) -> dict[str, Any]:
+    """Expose only public, copy-ready editorial fields from an AI review."""
+    def clean_markdown(value: Any, limit: int = 20000) -> str:
+        raw = str(value or "").replace("\\r\\n", "\\n").replace("\\r", "\\n")
+        raw = re.sub(r"<\\s*(script|style|iframe|object)[^>]*>.*?<\\s*/\\s*\\1\\s*>", "", raw, flags=re.I | re.S)
+        raw = re.sub(r"<[^>]*>", "", raw)
+        return raw.strip()[:limit]
+
+    gaps = row.get("factual_gaps") if isinstance(row.get("factual_gaps"), list) else []
+    terms = row.get("search_terms") if isinstance(row.get("search_terms"), list) else []
+    aliases = row.get("search_aliases") if isinstance(row.get("search_aliases"), list) else []
+    return {
+        "item_id": text(row.get("item_id"), 100),
+        "title": text(row.get("title"), 300),
+        "url": safe_url(row.get("url")),
+        "severity": row.get("severity") if row.get("severity") in {"high", "medium", "low"} else "medium",
+        "audit_summary": text(row.get("audit_summary"), 1200),
+        "strengths": [text(x, 300) for x in row.get("strengths", [])[:8] if x] if isinstance(row.get("strengths"), list) else [],
+        "issues": [text(x, 500) for x in row.get("issues", [])[:12] if x] if isinstance(row.get("issues"), list) else [],
+        "factual_gaps": [text(x, 400) for x in gaps[:12] if x],
+        "original_title": text(row.get("original_title"), 300),
+        "original_description": clean_markdown(row.get("original_description"), 12000),
+        "recommended_title": text(row.get("recommended_title"), 300),
+        "description_markdown": clean_markdown(row.get("description_markdown"), 20000),
+        "meta_title": text(row.get("meta_title"), 300),
+        "meta_description": text(row.get("meta_description"), 500),
+        "search_terms": [text(x, 120) for x in terms[:30] if x],
+        "search_aliases": [text(x, 120) for x in aliases[:30] if x],
+        "editorial_notes": text(row.get("editorial_notes"), 1200),
+        "confidence": row.get("confidence") if row.get("confidence") in {"high", "medium", "low"} else "medium",
+    }
+
+
+def load_latest_ai_review() -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str, Any]]]:
+    candidates = []
+    for path in Path("ai-reviews").glob("*.json"):
+        review = load_json(path)
+        candidates.append((str(review.get("generated_at") or ""), path.name, path, review))
+    if not candidates:
+        return {}, [], []
+    _, _, report_path, review = max(candidates, key=lambda item: (item[0], item[1]))
     recommendations: list[dict[str, Any]] = []
     for finding in review.get("recommendations", []):
         if not isinstance(finding, dict):
             continue
         examples = finding.get("examples") if isinstance(finding.get("examples"), list) else []
         source = "avito" if finding.get("scope") == "avito" else "store"
-        targets = examples or [{}]
-        for example in targets:
+        for example in examples or [{}]:
             if not isinstance(example, dict):
                 continue
             title = text(example.get("title") or example.get("family") or finding.get("title"), 300)
@@ -113,13 +148,19 @@ def load_latest_ai_review() -> tuple[dict[str, Any], list[dict[str, Any]]]:
                 "message": text(finding.get("message"), 500),
                 "recommendation": text(finding.get("action"), 700),
             })
+    content_reviews = [
+        safe_content_review(row)
+        for row in review.get("product_reviews", [])
+        if isinstance(row, dict) and row.get("description_markdown")
+    ]
     return {
         "generated_at": text(review.get("generated_at"), 80),
         "source": review.get("source", {}),
         "metrics": review.get("metrics", {}),
         "recommendations_count": len(recommendations),
-        "report_file": review_files[-1].name,
-    }, recommendations
+        "content_reviews_count": len(content_reviews),
+        "report_file": report_path.name,
+    }, recommendations, content_reviews
 
 
 def build(data_dir: Path) -> dict[str, Any]:
@@ -133,7 +174,7 @@ def build(data_dir: Path) -> dict[str, Any]:
     avito_items = [safe_avito(x) for x in avito_raw if isinstance(x, dict)]
     stats = [x for x in stats_raw if isinstance(x, dict)]
     recommendations = [safe_recommendation(x) for x in recs_raw if isinstance(x, dict)]
-    ai_review, ai_recommendations = load_latest_ai_review()
+    ai_review, ai_recommendations, ai_content_reviews = load_latest_ai_review()
     recommendations.extend(ai_recommendations)
     views, contacts = total(stats, "views"), total(stats, "contacts")
     metrics = {
@@ -177,6 +218,7 @@ def build(data_dir: Path) -> dict[str, Any]:
         "metrics": metrics,
         "history": history,
         "recommendations": recommendations,
+        "ai_content_reviews": ai_content_reviews,
         "products": products,
         "avito_items": avito_items,
     }
