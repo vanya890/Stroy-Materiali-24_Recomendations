@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T15:11:41.337386+00:00",
+  "generated_at": "2026-11-23T15:25:28.115453+00:00",
   "store_products": [
     {
       "id": "532633581",
@@ -32324,7 +32324,7 @@
       "views": 85.0,
       "contacts": 5.0,
       "favorites": 25.0,
-      "impressions": 470.0,
+      "impressions": 471.0,
       "raw_metrics": {
         "id": 8420668566,
         "metrics": [
@@ -32342,7 +32342,7 @@
           },
           {
             "slug": "impressions",
-            "value": 470
+            "value": 471
           }
         ],
         "type": "items"
@@ -32353,7 +32353,7 @@
       "views": 71.0,
       "contacts": 1.0,
       "favorites": 10.0,
-      "impressions": 282.0,
+      "impressions": 283.0,
       "raw_metrics": {
         "id": 8014898241,
         "metrics": [
@@ -32371,7 +32371,7 @@
           },
           {
             "slug": "impressions",
-            "value": 282
+            "value": 283
           }
         ],
         "type": "items"
@@ -32411,7 +32411,7 @@
       "views": 61.0,
       "contacts": 1.0,
       "favorites": 4.0,
-      "impressions": 372.0,
+      "impressions": 373.0,
       "raw_metrics": {
         "id": 8367010296,
         "metrics": [
@@ -32429,7 +32429,7 @@
           },
           {
             "slug": "impressions",
-            "value": 372
+            "value": 373
           }
         ],
         "type": "items"
@@ -32469,7 +32469,7 @@
       "views": 42.0,
       "contacts": 4.0,
       "favorites": 2.0,
-      "impressions": 251.0,
+      "impressions": 253.0,
       "raw_metrics": {
         "id": 8489816764,
         "metrics": [
@@ -32487,7 +32487,7 @@
           },
           {
             "slug": "impressions",
-            "value": 251
+            "value": 253
           }
         ],
         "type": "items"
@@ -32498,7 +32498,7 @@
       "views": 37.0,
       "contacts": 0.0,
       "favorites": 8.0,
-      "impressions": 187.0,
+      "impressions": 188.0,
       "raw_metrics": {
         "id": 8237938075,
         "metrics": [
@@ -32516,7 +32516,7 @@
           },
           {
             "slug": "impressions",
-            "value": 187
+            "value": 188
           }
         ],
         "type": "items"
@@ -32527,7 +32527,7 @@
       "views": 35.0,
       "contacts": 3.0,
       "favorites": 4.0,
-      "impressions": 108.0,
+      "impressions": 109.0,
       "raw_metrics": {
         "id": 8489355745,
         "metrics": [
@@ -32545,7 +32545,7 @@
           },
           {
             "slug": "impressions",
-            "value": 108
+            "value": 109
           }
         ],
         "type": "items"
@@ -32614,7 +32614,7 @@
       "views": 22.0,
       "contacts": 0.0,
       "favorites": 6.0,
-      "impressions": 167.0,
+      "impressions": 170.0,
       "raw_metrics": {
         "id": 8368280501,
         "metrics": [
@@ -32632,7 +32632,7 @@
           },
           {
             "slug": "impressions",
-            "value": 167
+            "value": 170
           }
         ],
         "type": "items"
@@ -32701,7 +32701,7 @@
       "views": 16.0,
       "contacts": 0.0,
       "favorites": 1.0,
-      "impressions": 108.0,
+      "impressions": 109.0,
       "raw_metrics": {
         "id": 8463538616,
         "metrics": [
@@ -32719,7 +32719,7 @@
           },
           {
             "slug": "impressions",
-            "value": 108
+            "value": 109
           }
         ],
         "type": "items"
@@ -33310,7 +33310,7 @@
       "views": 7.0,
       "contacts": 0.0,
       "favorites": 0.0,
-      "impressions": 27.0,
+      "impressions": 28.0,
       "raw_metrics": {
         "id": 8270050080,
         "metrics": [
@@ -33328,7 +33328,7 @@
           },
           {
             "slug": "impressions",
-            "value": 27
+            "value": 28
           }
         ],
         "type": "items"
@@ -33455,7 +33455,7 @@
       "views": 6.0,
       "contacts": 0.0,
       "favorites": 0.0,
-      "impressions": 32.0,
+      "impressions": 33.0,
       "raw_metrics": {
         "id": 8421995002,
         "metrics": [
@@ -33473,7 +33473,7 @@
           },
           {
             "slug": "impressions",
-            "value": 32
+            "value": 33
           }
         ],
         "type": "items"
@@ -33484,7 +33484,7 @@
       "views": 6.0,
       "contacts": 1.0,
       "favorites": 2.0,
-      "impressions": 18.0,
+      "impressions": 19.0,
       "raw_metrics": {
         "id": 8458290979,
         "metrics": [
@@ -33502,7 +33502,7 @@
           },
           {
             "slug": "impressions",
-            "value": 18
+            "value": 19
           }
         ],
         "type": "items"
@@ -33513,7 +33513,7 @@
       "views": 6.0,
       "contacts": 1.0,
       "favorites": 1.0,
-      "impressions": 34.0,
+      "impressions": 35.0,
       "raw_metrics": {
         "id": 8549769288,
         "metrics": [
@@ -33531,7 +33531,7 @@
           },
           {
             "slug": "impressions",
-            "value": 34
+            "value": 35
           }
         ],
         "type": "items"
@@ -33861,7 +33861,7 @@
       "views": 5.0,
       "contacts": 0.0,
       "favorites": 0.0,
-      "impressions": 40.0,
+      "impressions": 41.0,
       "raw_metrics": {
         "id": 8470350698,
         "metrics": [
@@ -33879,7 +33879,7 @@
           },
           {
             "slug": "impressions",
-            "value": 40
+            "value": 41
           }
         ],
         "type": "items"
@@ -33890,7 +33890,7 @@
       "views": 5.0,
       "contacts": 0.0,
       "favorites": 1.0,
-      "impressions": 20.0,
+      "impressions": 21.0,
       "raw_metrics": {
         "id": 8563183111,
         "metrics": [
@@ -33908,7 +33908,7 @@
           },
           {
             "slug": "impressions",
-            "value": 20
+            "value": 21
           }
         ],
         "type": "items"
@@ -33938,6 +33938,35 @@
           {
             "slug": "impressions",
             "value": 29
+          }
+        ],
+        "type": "items"
+      }
+    },
+    {
+      "id": "8578922164",
+      "views": 5.0,
+      "contacts": 0.0,
+      "favorites": 1.0,
+      "impressions": 22.0,
+      "raw_metrics": {
+        "id": 8578922164,
+        "metrics": [
+          {
+            "slug": "views",
+            "value": 5
+          },
+          {
+            "slug": "contacts",
+            "value": 0
+          },
+          {
+            "slug": "favorites",
+            "value": 1
+          },
+          {
+            "slug": "impressions",
+            "value": 22
           }
         ],
         "type": "items"
@@ -34321,35 +34350,6 @@
       }
     },
     {
-      "id": "8578922164",
-      "views": 4.0,
-      "contacts": 0.0,
-      "favorites": 1.0,
-      "impressions": 20.0,
-      "raw_metrics": {
-        "id": 8578922164,
-        "metrics": [
-          {
-            "slug": "views",
-            "value": 4
-          },
-          {
-            "slug": "contacts",
-            "value": 0
-          },
-          {
-            "slug": "favorites",
-            "value": 1
-          },
-          {
-            "slug": "impressions",
-            "value": 20
-          }
-        ],
-        "type": "items"
-      }
-    },
-    {
       "id": "2287572577",
       "views": 3.0,
       "contacts": 1.0,
@@ -34576,6 +34576,35 @@
           {
             "slug": "impressions",
             "value": 21
+          }
+        ],
+        "type": "items"
+      }
+    },
+    {
+      "id": "8238822916",
+      "views": 3.0,
+      "contacts": 1.0,
+      "favorites": 0.0,
+      "impressions": 8.0,
+      "raw_metrics": {
+        "id": 8238822916,
+        "metrics": [
+          {
+            "slug": "views",
+            "value": 3
+          },
+          {
+            "slug": "contacts",
+            "value": 1
+          },
+          {
+            "slug": "favorites",
+            "value": 0
+          },
+          {
+            "slug": "impressions",
+            "value": 8
           }
         ],
         "type": "items"
@@ -35597,35 +35626,6 @@
       }
     },
     {
-      "id": "8238822916",
-      "views": 2.0,
-      "contacts": 1.0,
-      "favorites": 0.0,
-      "impressions": 8.0,
-      "raw_metrics": {
-        "id": 8238822916,
-        "metrics": [
-          {
-            "slug": "views",
-            "value": 2
-          },
-          {
-            "slug": "contacts",
-            "value": 1
-          },
-          {
-            "slug": "favorites",
-            "value": 0
-          },
-          {
-            "slug": "impressions",
-            "value": 8
-          }
-        ],
-        "type": "items"
-      }
-    },
-    {
       "id": "8269978751",
       "views": 2.0,
       "contacts": 0.0,
@@ -36239,7 +36239,7 @@
       "views": 2.0,
       "contacts": 1.0,
       "favorites": 0.0,
-      "impressions": 27.0,
+      "impressions": 28.0,
       "raw_metrics": {
         "id": 8413670524,
         "metrics": [
@@ -36257,7 +36257,7 @@
           },
           {
             "slug": "impressions",
-            "value": 27
+            "value": 28
           }
         ],
         "type": "items"
@@ -37109,7 +37109,7 @@
       "views": 1.0,
       "contacts": 0.0,
       "favorites": 3.0,
-      "impressions": 6.0,
+      "impressions": 7.0,
       "raw_metrics": {
         "id": 2607461688,
         "metrics": [
@@ -37127,7 +37127,7 @@
           },
           {
             "slug": "impressions",
-            "value": 6
+            "value": 7
           }
         ],
         "type": "items"
@@ -39110,7 +39110,7 @@
       "views": 1.0,
       "contacts": 0.0,
       "favorites": 1.0,
-      "impressions": 21.0,
+      "impressions": 22.0,
       "raw_metrics": {
         "id": 8499083089,
         "metrics": [
@@ -39128,7 +39128,7 @@
           },
           {
             "slug": "impressions",
-            "value": 21
+            "value": 22
           }
         ],
         "type": "items"
@@ -40531,7 +40531,7 @@
       "views": 0.0,
       "contacts": 0.0,
       "favorites": 0.0,
-      "impressions": 4.0,
+      "impressions": 5.0,
       "raw_metrics": {
         "id": 2607765574,
         "metrics": [
@@ -40549,7 +40549,7 @@
           },
           {
             "slug": "impressions",
-            "value": 4
+            "value": 5
           }
         ],
         "type": "items"
@@ -41111,7 +41111,7 @@
       "views": 0.0,
       "contacts": 0.0,
       "favorites": 0.0,
-      "impressions": 12.0,
+      "impressions": 13.0,
       "raw_metrics": {
         "id": 8142739930,
         "metrics": [
@@ -41129,7 +41129,7 @@
           },
           {
             "slug": "impressions",
-            "value": 12
+            "value": 13
           }
         ],
         "type": "items"
@@ -42822,7 +42822,7 @@
       "views": 0.0,
       "contacts": 0.0,
       "favorites": 0.0,
-      "impressions": 10.0,
+      "impressions": 11.0,
       "raw_metrics": {
         "id": 8349192904,
         "metrics": [
@@ -42840,7 +42840,7 @@
           },
           {
             "slug": "impressions",
-            "value": 10
+            "value": 11
           }
         ],
         "type": "items"
