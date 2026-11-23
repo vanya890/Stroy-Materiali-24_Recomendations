@@ -29,7 +29,7 @@ Only fields actually present in the saved snapshot are exported. If the source A
 
 ## What ChatGPT does next
 
-ChatGPT downloads the artifact, reads and analyzes the actual content, then saves the recommendations in `ai-reviews/` as Markdown and JSON. The report is not automatically added to the public Pages dashboard, and product listings are never edited automatically.
+ChatGPT downloads the artifact, reads and analyzes the actual content, then saves recommendations in `ai-reviews/` as Markdown and JSON. The Pages builder reads the newest JSON report, adds its AI findings to the public recommendation dataset, and displays them with the `AI-анализ` source filter. A push of the JSON report also triggers the Telegram notification workflow. Product listings are never edited automatically.
 
 ## Manual fallback
 
