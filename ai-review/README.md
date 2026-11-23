@@ -29,7 +29,7 @@ Only fields actually present in the saved snapshot are exported. If the source A
 
 ## What ChatGPT does next
 
-ChatGPT downloads the artifact, reads and analyzes the actual content, then saves recommendations in `ai-reviews/` as Markdown and JSON. The Pages builder reads the newest JSON report, adds its AI findings to the public recommendation dataset, and displays them with the `AI-анализ` source filter. A push of the JSON report also triggers the Telegram notification workflow. Product listings are never edited automatically.
+ChatGPT downloads the artifact, audits the current copy, and saves item-level recommendations in `ai-reviews/` as Markdown and JSON. A product review can include the original title and description, strengths, issues, factual gaps, a recommended title, alternative SEO titles, a complete Markdown description, SEO title/description, search phrases, transliteration aliases, confidence, and editorial notes. The Pages builder publishes the newest report as copy-ready cards with rendered formatting and separate actions to copy Markdown, rich HTML for the InSales editor, or the complete SEO package. The dashboard keeps the source description beside the proposed revision. A push of the JSON report triggers a Telegram digest with the number and titles of ready-to-copy drafts. Product listings are never edited automatically.
 
 ## Manual fallback
 
