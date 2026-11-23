@@ -74,12 +74,19 @@ class ShopFeedClient:
             raise ApiError("Store feed is not valid XML") from None
 
         offers = [node for node in root.iter() if _local_name(node.tag) == "offer"]
+        # InSales may expose a Google Merchant / RSS 2.0 feed instead of YML <offer> nodes.
+        if not offers:
+            offers = [
+                node for node in root.iter()
+                if _local_name(node.tag) == "item"
+                and (_child_text(node, "title", "name") or _child_text(node, "id", "g:id"))
+            ]
         if not offers:
             tag_counts = Counter(_local_name(node.tag) for node in root.iter())
             structure = ", ".join(f"{tag}={count}" for tag, count in tag_counts.most_common(18))
             root_children = ", ".join(_local_name(node.tag) for node in list(root)[:12]) or "(none)"
             raise ApiError(
-                "XML is valid but contains no <offer> elements; "
+                "XML is valid but contains neither YML <offer> nor RSS <item> products; "
                 f"root=<{_local_name(root.tag)}>, direct children=[{root_children}], "
                 f"tag counts=[{structure}], content type: {content_type or 'unknown'}. "
                 "Inspect the InSales export template."
@@ -87,19 +94,21 @@ class ShopFeedClient:
 
         products: list[dict[str, Any]] = []
         for offer in offers:
-            pictures = _texts(offer, "picture")
-            if not pictures:
-                pictures = _texts(offer, "image")
+            pictures = []
+            for image_tag in ("picture", "image", "image_link", "additional_image_link"):
+                pictures.extend(_texts(offer, image_tag))
+            # Preserve order while removing duplicate image URLs.
+            pictures = list(dict.fromkeys(pictures))
             title = _child_text(offer, "name", "model", "title")
             product_id = offer.attrib.get("id") or offer.attrib.get("group_id") or _child_text(
-                offer, "id", "vendorCode", "sku"
+                offer, "id", "vendorCode", "sku", "mpn", "gtin"
             )
             url = _child_text(offer, "url", "link")
             description = _child_text(offer, "description", "shortDescription", "short_description")
             price = _child_text(offer, "price")
-            category = _child_text(offer, "categoryId", "category")
-            sku = _child_text(offer, "vendorCode", "sku")
-            available = offer.attrib.get("available") or _child_text(offer, "available")
+            category = _child_text(offer, "categoryId", "category", "product_type", "google_product_category")
+            sku = _child_text(offer, "vendorCode", "sku", "mpn", "gtin")
+            available = offer.attrib.get("available") or _child_text(offer, "available", "availability")
             products.append({
                 "id": product_id or f"feed-{len(products) + 1}",
                 "title": title or "",
