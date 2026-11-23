@@ -9,7 +9,7 @@ def _number(value: Any) -> float | None:
         if value is None or value == "":
             return None
         normalized = str(value).replace(" ", "").replace(",", ".")
-        match = re.search(r"[-+]?\\d+(?:\\.\\d+)?", normalized)
+        match = re.search(r"[-+]?[0-9]+(?:[.][0-9]+)?", normalized)
         return float(match.group(0)) if match else None
     except (TypeError, ValueError):
         return None
