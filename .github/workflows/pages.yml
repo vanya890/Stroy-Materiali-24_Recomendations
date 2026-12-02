@@ -9,6 +9,10 @@ on:
       - ".github/workflows/pages.yml"
       - "README.md"
       - "ai-reviews/**"
+    # Local analytics exports are written to the dedicated history branch.
+  push:
+    branches: [monitoring-data]
+    paths: ["data/website-analytics.json"]
   workflow_run:
     workflows: ["Store and Avito Monitor"]
     types: [completed]
@@ -47,6 +51,11 @@ jobs:
           python-version: "3.12"
       - name: Build privacy-filtered public dataset
         run: python scripts/build_public_site.py --data-dir monitoring-data/data --output site/data.json
+      - name: Publish normalized website analytics dataset
+        run: |
+          if [ -f monitoring-data/data/website-analytics.json ]; then
+            cp monitoring-data/data/website-analytics.json site/website-analytics-source.json
+          fi
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
