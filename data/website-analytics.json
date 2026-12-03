@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T12:24:52.999Z",
+  "generated_at": "2026-12-03T12:28:26.570Z",
   "period": "Последние 28 дней: 2026-11-05 — 2026-12-02",
   "sources": [
     {
       "id": "gsc",
       "name": "Google Search Console",
       "status": "ok",
-      "updated_at": "2026-12-03T12:24:55.505Z"
+      "updated_at": "2026-12-03T12:28:36.627Z"
     },
     {
       "id": "yandex",
