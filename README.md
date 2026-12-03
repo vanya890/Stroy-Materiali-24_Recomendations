@@ -37,7 +37,11 @@ python -m pytest -q
 
 ## Аналитика поисковых систем
 
-Отдельная страница для агрегированных данных Google Search Console, Яндекс, Bing Webmaster и Microsoft Clarity: [Аналитика сайта](https://vanya890.github.io/Stroy-Materiali-24_Recomendations/website-analytics.html). Контракт локального экспорта и правила приватности описаны в [`docs/WEBSITE_ANALYTICS_EXPORT.md`](docs/WEBSITE_ANALYTICS_EXPORT.md). Для публикации локальный сборщик должен записывать нормализованный `data/website-analytics.json` в ветку `monitoring-data`.
+Отдельная страница для агрегированных данных Google Search Console, Яндекс, Bing Webmaster и Microsoft Clarity: [Аналитика сайта](https://vanya890.github.io/Stroy-Materiali-24_Recomendations/website-analytics.html). Контракт локального экспорта и правила приватности описаны в [`docs/WEBSITE_ANALYTICS_EXPORT.md`](docs/WEBSITE_ANALYTICS_EXPORT.md).
+
+Локальный проект `S:\Work\Git\WebsiteAnalyticsMCP` ежедневно в 08:00 собирает доступную аналитику, сохраняет историю на компьютере и публикует только нормализованный `data/website-analytics.json` в ветку `monitoring-data`. Публикатор использует Git Credential Manager и не помещает OAuth-токены или API-ключи в репозиторий. Источники отображают независимый статус доступности; отсутствующие данные не заменяются нулями.
+
+На момент последней проверки Google Search Console подключён. Для Яндекса и Bing ещё не заданы локальные ключи, а Microsoft Clarity временно возвращает HTTP 503. Эти ограничения отображаются в панели.
 
 ## Публичная аналитическая панель
 
