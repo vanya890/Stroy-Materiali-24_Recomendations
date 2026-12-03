@@ -164,6 +164,72 @@ def load_latest_ai_review() -> tuple[dict[str, Any], list[dict[str, Any]], list[
     }, recommendations, content_reviews
 
 
+
+def safe_website_analytics(data_dir: Path) -> dict[str, Any]:
+    """Build a strict public allowlist for Search Console, Yandex, Bing and Clarity."""
+    raw = load_json(data_dir / "website-analytics.json")
+    if not raw:
+        return {}
+
+    def rows(key: str, fields: tuple[str, ...], limit: int) -> list[dict[str, Any]]:
+        source = raw.get(key) if isinstance(raw.get(key), list) else []
+        result = []
+        for row in source[:limit]:
+            if not isinstance(row, dict):
+                continue
+            item: dict[str, Any] = {}
+            for field in fields:
+                value = row.get(field)
+                if field == "url":
+                    item[field] = safe_url(value)
+                elif field in {"clicks", "impressions", "visits", "users", "sessions", "conversions"}:
+                    item[field] = number(value)
+                elif field in {"ctr", "position", "bounce_rate", "avg_duration"}:
+                    item[field] = number(value)
+                else:
+                    item[field] = text(value, 700)
+            result.append(item)
+        return result
+
+    metrics_raw = raw.get("metrics") if isinstance(raw.get("metrics"), dict) else {}
+    metrics = {}
+    for key in ("clicks", "impressions", "ctr", "position", "visits", "users", "sessions", "conversions"):
+        metrics[key] = number(metrics_raw.get(key))
+    sources = []
+    for row in (raw.get("sources") if isinstance(raw.get("sources"), list) else [])[:12]:
+        if not isinstance(row, dict):
+            continue
+        sources.append({
+            "id": text(row.get("id"), 40),
+            "name": text(row.get("name"), 100),
+            "status": text(row.get("status"), 40),
+            "updated_at": text(row.get("updated_at"), 80),
+        })
+    recommendations = []
+    for row in (raw.get("recommendations") if isinstance(raw.get("recommendations"), list) else [])[:200]:
+        if not isinstance(row, dict):
+            continue
+        severity = row.get("severity") if row.get("severity") in {"high", "medium", "low"} else "low"
+        recommendations.append({
+            "source": text(row.get("source"), 40),
+            "severity": severity,
+            "title": text(row.get("title"), 300),
+            "message": text(row.get("message"), 700),
+            "recommendation": text(row.get("recommendation"), 1000),
+            "url": safe_url(row.get("url")),
+        })
+    return {
+        "generated_at": text(raw.get("generated_at"), 80),
+        "period": text(raw.get("period"), 100),
+        "sources": sources,
+        "metrics": metrics,
+        "top_queries": rows("top_queries", ("query", "clicks", "impressions", "ctr", "position"), 100),
+        "top_pages": rows("top_pages", ("url", "clicks", "impressions", "ctr", "position", "visits", "users"), 100),
+        "recommendations": recommendations,
+        "notes": [text(x, 500) for x in raw.get("notes", [])[:20] if x] if isinstance(raw.get("notes"), list) else [],
+    }
+
+
 def build(data_dir: Path) -> dict[str, Any]:
     state = load_json(data_dir / "state.json")
     report = load_json(data_dir / "report.json")
@@ -176,6 +242,7 @@ def build(data_dir: Path) -> dict[str, Any]:
     stats = [x for x in stats_raw if isinstance(x, dict)]
     recommendations = [safe_recommendation(x) for x in recs_raw if isinstance(x, dict)]
     ai_review, ai_recommendations, ai_content_reviews = load_latest_ai_review()
+    website_analytics = safe_website_analytics(data_dir)
     recommendations.extend(ai_recommendations)
     views, contacts = total(stats, "views"), total(stats, "contacts")
     metrics = {
@@ -205,6 +272,7 @@ def build(data_dir: Path) -> dict[str, Any]:
         "generated_at": report.get("generated_at") or state.get("generated_at"),
         "freshness": report.get("freshness", {}),
         "ai_review": ai_review,
+        "website_analytics": website_analytics,
         "warnings_count": len(report.get("warnings", [])),
         "notices_count": len(report.get("notices", [])),
         "counts": {

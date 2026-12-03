@@ -35,6 +35,10 @@ python -m pytest -q
 
 Проект не выполняет автоматическое редактирование карточек и объявлений. Для управления контентом Авито через Автозагрузку потребуется отдельный фид и проверка схемы каталога.
 
+## Аналитика поисковых систем
+
+Отдельная страница для агрегированных данных Google Search Console, Яндекс, Bing Webmaster и Microsoft Clarity: [Аналитика сайта](https://vanya890.github.io/Stroy-Materiali-24_Recomendations/website-analytics.html). Контракт локального экспорта и правила приватности описаны в [`docs/WEBSITE_ANALYTICS_EXPORT.md`](docs/WEBSITE_ANALYTICS_EXPORT.md). Для публикации локальный сборщик должен записывать нормализованный `data/website-analytics.json` в ветку `monitoring-data`.
+
 ## Публичная аналитическая панель
 
 После успешного запуска мониторинга данные автоматически публикуются на GitHub Pages:

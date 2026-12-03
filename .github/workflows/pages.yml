@@ -2,13 +2,7 @@ name: Deploy public dashboard
 
 on:
   push:
-    branches: [main]
-    paths:
-      - "site/**"
-      - "scripts/build_public_site.py"
-      - ".github/workflows/pages.yml"
-      - "README.md"
-      - "ai-reviews/**"
+    branches: [main, monitoring-data]
   workflow_run:
     workflows: ["Store and Avito Monitor"]
     types: [completed]

@@ -55,3 +55,35 @@ def test_public_dataset_includes_latest_copy_ready_product_review(tmp_path, monk
     assert draft["alternative_titles"] == ["Клей для плитки"]
     assert "private_token" not in json.dumps(payload, ensure_ascii=False)
     assert "must-not-leak" not in json.dumps(payload, ensure_ascii=False)
+
+
+def test_public_dataset_sanitizes_website_analytics(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "ai-reviews").mkdir()
+    data_dir = tmp_path / "data"
+    data_dir.mkdir()
+    (data_dir / "state.json").write_text(json.dumps({"store_products": [], "avito_items": []}), encoding="utf-8")
+    (data_dir / "report.json").write_text("{}", encoding="utf-8")
+    (data_dir / "website-analytics.json").write_text(json.dumps({
+        "generated_at": "2026-12-02T10:00:00Z",
+        "period": "Последние 28 дней",
+        "metrics": {"clicks": 120, "impressions": 3000, "ctr": 4.0, "position": 8.2, "private_key": "do-not-export"},
+        "sources": [{"id": "gsc", "name": "Google Search Console", "status": "ok", "access_token": "secret"}],
+        "top_queries": [{"query": "пенопласт 50 мм", "clicks": 12, "impressions": 90, "ctr": 13.3, "position": 3.1}],
+        "top_pages": [{"url": "https://stroy-materiali-24.ru/catalog/foam", "clicks": 12}],
+        "recommendations": [{"severity": "high", "title": "Проверить страницу", "message": "Низкий CTR", "recommendation": "Уточнить title", "url": "javascript:alert(1)", "raw_response": "private"}],
+        "notes": ["Показатели разных систем не суммируются."],
+        "raw_api_response": {"token": "must-not-leak"},
+    }, ensure_ascii=False), encoding="utf-8")
+
+    payload = build(data_dir)
+    public = json.dumps(payload, ensure_ascii=False)
+    analytics = payload["website_analytics"]
+    assert analytics["metrics"]["clicks"] == 120
+    assert analytics["top_queries"][0]["query"] == "пенопласт 50 мм"
+    assert analytics["top_pages"][0]["url"] == "https://stroy-materiali-24.ru/catalog/foam"
+    assert analytics["recommendations"][0]["url"] is None
+    assert "private_key" not in public
+    assert "access_token" not in public
+    assert "must-not-leak" not in public
+    assert "raw_response" not in public

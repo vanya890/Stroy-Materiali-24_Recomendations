@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Поисковая аналитика Stroy Materiali 24: Google, Яндекс, Bing и Microsoft Clarity.">
+<title>SM24 · Аналитика сайта</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#142136;--line:#2a3b53;--muted:#9aabc0;--text:#edf3fb;--accent:#f0b34e;--green:#69d5ad;--red:#ff8585}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0,#263958,transparent 38%),var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:1280px;margin:auto;padding:28px 22px 60px}a{color:var(--accent);text-decoration:none}.top{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:32px}.brand{font-weight:800;letter-spacing:.04em}.muted{color:var(--muted)}h1{font-size:clamp(26px,4vw,38px);margin:8px 0}.lead{color:var(--muted);margin:0 0 24px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:linear-gradient(145deg,#17263b,#111b2b);border:1px solid var(--line);border-radius:14px;padding:17px;min-width:0}.label{color:var(--muted);font-size:12px}.value{font-size:27px;font-weight:750;margin-top:8px}.section{margin-top:28px}.section h2{font-size:18px;margin:0 0 12px}.sources{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.source{border:1px solid var(--line);border-radius:11px;padding:12px;background:#111b2b}.status{font-size:11px;color:var(--green)}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}.table{width:100%;border-collapse:collapse;min-width:650px}.table th,.table td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);font-size:12px}.table th{color:var(--muted);font-weight:600;background:#111b2b}.table tr:last-child td{border:0}.rec-list{display:grid;gap:10px}.rec{background:#142136;border:1px solid var(--line);border-radius:12px;padding:15px}.rec h3{font-size:14px;margin:0 0 6px}.rec p{color:#c6d2e2;margin:5px 0}.tag{display:inline-block;border-radius:20px;padding:3px 8px;font-size:10px;background:#24364d}.high{color:#ff9999}.medium{color:#f5c66f}.low{color:#83dfbd}.empty{padding:24px;text-align:center;color:var(--muted);background:#121d2e;border:1px dashed var(--line);border-radius:12px}.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+@media(max-width:850px){.grid,.sources{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.wrap{padding:18px 13px 40px}.grid,.sources{grid-template-columns:1fr 1fr}.value{font-size:22px}.top{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand">STROY MATERIALI 24 · АНАЛИТИКА</div><a href="./index.html">← Общая панель</a></header>
+<div class="muted">ПОИСКОВЫЕ СИСТЕМЫ И ПОВЕДЕНИЕ ПОСЕТИТЕЛЕЙ</div><h1>Аналитика сайта</h1>
+<p class="lead">Google Search Console · Яндекс · Bing Webmaster · Microsoft Clarity</p>
+<div id="updated" class="muted">Загрузка данных…</div>
+<section class="section"><h2>Сводные показатели</h2><div id="metrics" class="grid"></div></section>
+<section class="section"><h2>Подключённые источники</h2><div id="sources" class="sources"></div></section>
+<section class="section"><h2>Популярные поисковые запросы</h2><div id="queries"></div></section>
+<section class="section"><h2>Страницы сайта из поиска</h2><div id="pages"></div></section>
+<section class="section"><h2>Рекомендации и найденные проблемы</h2><div id="recommendations" class="rec-list"></div></section>
+<section class="section"><h2>Примечания</h2><div id="notes" class="muted"></div></section>
+<footer class="foot">Публикуются только нормализованные и разрешённые к публикации поля. Данные могут обновляться с задержкой, зависящей от источника.</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),fmt=v=>v==null?'—':Number(v).toLocaleString('ru-RU',{maximumFractionDigits:2}),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function table(rows,fields){if(!rows?.length)return '<div class="empty">Пока нет данных. После первой выгрузки аналитики таблица заполнится автоматически.</div>';return '<div class="table-wrap"><table class="table"><thead><tr>'+fields.map(x=>'<th>'+x[1]+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+fields.map(x=>'<td>'+((x[0]==='url'&&r.url)?'<a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.url)+'</a>':esc(r[x[0]]??'—'))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+fetch('./data.json').then(r=>{if(!r.ok)throw Error('dashboard data unavailable');return r.json()}).then(root=>{
+ const d=root.website_analytics||{};
+ $('#updated').textContent=d.generated_at?'Обновлено: '+d.generated_at+(d.period?' · период: '+d.period:''):'Аналитический экспорт ещё не опубликован';
+ const m=d.metrics||{},defs=[['Показы','impressions'],['Клики','clicks'],['CTR','ctr'],['Средняя позиция','position'],['Посещения','visits'],['Пользователи','users'],['Сессии','sessions'],['Конверсии','conversions']];
+ $('#metrics').innerHTML=defs.map(([label,key])=>'<article class="card"><div class="label">'+label+'</div><div class="value">'+fmt(m[key])+(key==='ctr'&&m[key]!=null?'%':'')+'</div></article>').join('');
+ const sources=d.sources||[];$('#sources').innerHTML=sources.length?sources.map(s=>'<div class="source"><b>'+esc(s.name||s.id)+'</b><div class="status">'+esc(s.status||'Данные получены')+'</div><div class="muted">'+esc(s.updated_at||'')+'</div></div>').join(''):'<div class="empty">Источники появятся после первой выгрузки</div>';
+ $('#queries').innerHTML=table(d.top_queries,[['query','Запрос'],['clicks','Клики'],['impressions','Показы'],['ctr','CTR'],['position','Позиция']]);
+ $('#pages').innerHTML=table(d.top_pages,[['url','Страница'],['clicks','Клики'],['impressions','Показы'],['ctr','CTR'],['position','Позиция'],['visits','Посещения']]);
+ const recs=d.recommendations||[];$('#recommendations').innerHTML=recs.length?recs.map(x=>'<article class="rec"><span class="tag '+esc(x.severity)+'">'+esc(x.severity)+'</span> <span class="muted">'+esc(x.source)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.message)+'</p><p><b>Действие:</b> '+esc(x.recommendation)+'</p>'+(x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">Открыть страницу ↗</a>':'')+'</article>').join(''):'<div class="empty">Рекомендации появятся после анализа данных. Пустой отчёт не означает, что проблем нет.</div>';
+ $('#notes').innerHTML=(d.notes||[]).map(x=>'<p>'+esc(x)+'</p>').join('')||'Нет дополнительных примечаний.';
+}).catch(()=>{$('#updated').textContent='Не удалось загрузить публичный набор данных';});
+</script></body></html>
