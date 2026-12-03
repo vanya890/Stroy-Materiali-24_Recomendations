@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:13:39.831859+00:00",
+  "generated_at": "2026-12-03T12:28:00.562873+00:00",
   "sources": [
     "store",
     "avito_items",
@@ -11,8 +11,8 @@
     "avito_stats": "fresh"
   },
   "store_products_count": 1534,
-  "avito_items_count": 491,
-  "avito_stats_count": 446,
+  "avito_items_count": 459,
+  "avito_stats_count": 458,
   "recommendations": [
     {
       "source": "store",
@@ -3316,16 +3316,6 @@
     },
     {
       "source": "store",
-      "item_id": "532641848",
-      "title": "Гидроизоляция Евро 5 кг.",
-      "url": "https://stroy-materiali-24.ru/product/gidroizolyatsiya-euro-5-l?variant_id=532641848",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
       "item_id": "532641350",
       "title": "Скотч армированный",
       "url": "https://stroy-materiali-24.ru/product/skotch-armirovannyy?variant_id=532641350",
@@ -3349,16 +3339,6 @@
       "item_id": "532640687",
       "title": "Краб Кнауф",
       "url": "https://stroy-materiali-24.ru/product/krab-knauf?variant_id=532640687",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532641864",
-      "title": "Гидроизоляция Евро 10 кг",
-      "url": "https://stroy-materiali-24.ru/product/gidroizolyatsiya-euro-10-l?variant_id=532641864",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -9750,7 +9730,7 @@
       "title": "Объявление Авито 8390446123",
       "severity": "high",
       "code": "low_contact_conversion",
-      "message": "За период: 38 просмотров и 0 контактов; конверсия 0.00%.",
+      "message": "За период: 44 просмотров и 0 контактов; конверсия 0.00%.",
       "recommendation": "Проверить соответствие цены рынку, первые фотографии, заголовок, полноту характеристик и понятность условий доставки. Сравнивать одинаковые по длительности периоды."
     }
   ],
