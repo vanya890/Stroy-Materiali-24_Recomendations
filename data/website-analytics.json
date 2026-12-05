@@ -1,43 +1,1609 @@
 {
-  "generated_at": "2026-12-04T10:00:02.366Z",
-  "period": "Последние 28 дней: 2026-11-06 — 2026-12-03",
+  "generated_at": "2026-12-05T10:00:02.117Z",
+  "period": "Последние 28 дней: 2026-11-07 — 2026-12-04",
   "sources": [
     {
       "id": "gsc",
       "name": "Google Search Console",
-      "status": "unavailable",
-      "error": "MCP-сервер не ответил за 15 секунд"
+      "status": "ok",
+      "updated_at": "2026-12-05T10:00:17.534Z"
     },
     {
       "id": "yandex",
       "name": "Яндекс Вебмастер и Метрика",
       "status": "ok",
-      "updated_at": "2026-12-04T10:00:23.052Z"
+      "updated_at": "2026-12-05T10:00:18.518Z"
     },
     {
       "id": "bing",
       "name": "Bing Webmaster Tools",
-      "status": "ok",
-      "updated_at": "2026-12-04T10:00:44.186Z"
+      "status": "unavailable",
+      "error": "Error executing tool get_page_stats"
     },
     {
       "id": "clarity",
       "name": "Microsoft Clarity",
-      "status": "ok",
-      "updated_at": "2026-12-04T10:01:45.499Z"
+      "status": "unavailable",
+      "error": "MCP error -32001: Request timed out"
     }
   ],
   "metrics": {
-    "visits": 28005,
-    "users": 25259
+    "clicks": 10798,
+    "impressions": 867068,
+    "ctr": 1.25,
+    "position": 7.3,
+    "visits": 27542,
+    "users": 24828
   },
-  "top_queries": [],
-  "top_pages": [],
-  "recommendations": [],
+  "top_queries": [
+    {
+      "query": "жидкое стекло",
+      "clicks": 16,
+      "impressions": 3188,
+      "ctr": 0.5,
+      "position": 8.5
+    },
+    {
+      "query": "резак для пенопласта своими руками",
+      "clicks": 12,
+      "impressions": 247,
+      "ctr": 4.86,
+      "position": 5.4
+    },
+    {
+      "query": "чем клеить пенопласт",
+      "clicks": 10,
+      "impressions": 203,
+      "ctr": 4.93,
+      "position": 2.3
+    },
+    {
+      "query": "чем утеплить гараж изнутри недорого",
+      "clicks": 10,
+      "impressions": 72,
+      "ctr": 13.89,
+      "position": 1.9
+    },
+    {
+      "query": "грунтовка ceresit ct 17 инструкция",
+      "clicks": 8,
+      "impressions": 61,
+      "ctr": 13.11,
+      "position": 1.9
+    },
+    {
+      "query": "резак для пенопласта",
+      "clicks": 7,
+      "impressions": 162,
+      "ctr": 4.32,
+      "position": 9.8
+    },
+    {
+      "query": "клей кс",
+      "clicks": 6,
+      "impressions": 70,
+      "ctr": 8.57,
+      "position": 8.7
+    },
+    {
+      "query": "клей полиуретановый для пенополистирола",
+      "clicks": 6,
+      "impressions": 15,
+      "ctr": 40,
+      "position": 7.5
+    },
+    {
+      "query": "кнауф суперпол",
+      "clicks": 6,
+      "impressions": 458,
+      "ctr": 1.31,
+      "position": 9
+    },
+    {
+      "query": "краска сурик по дереву",
+      "clicks": 6,
+      "impressions": 7,
+      "ctr": 85.71,
+      "position": 4.6
+    },
+    {
+      "query": "самый простой погреб своими руками",
+      "clicks": 6,
+      "impressions": 187,
+      "ctr": 3.21,
+      "position": 8.7
+    },
+    {
+      "query": "утеплить рассаду",
+      "clicks": 6,
+      "impressions": 104,
+      "ctr": 5.77,
+      "position": 2.8
+    },
+    {
+      "query": "черный колер для краски",
+      "clicks": 6,
+      "impressions": 29,
+      "ctr": 20.69,
+      "position": 9.8
+    },
+    {
+      "query": "бюджетное утепление гаража",
+      "clicks": 5,
+      "impressions": 53,
+      "ctr": 9.43,
+      "position": 1.8
+    },
+    {
+      "query": "греется вилка в розетке что делать",
+      "clicks": 5,
+      "impressions": 32,
+      "ctr": 15.62,
+      "position": 1.6
+    },
+    {
+      "query": "грунтовка церезит ст 17 инструкция",
+      "clicks": 5,
+      "impressions": 45,
+      "ctr": 11.11,
+      "position": 1.5
+    },
+    {
+      "query": "как сделать резак для пенопласта своими руками",
+      "clicks": 5,
+      "impressions": 55,
+      "ctr": 9.09,
+      "position": 3.6
+    },
+    {
+      "query": "огнеупорный раствор",
+      "clicks": 5,
+      "impressions": 15,
+      "ctr": 33.33,
+      "position": 6.9
+    },
+    {
+      "query": "пробковый утеплитель для стен",
+      "clicks": 5,
+      "impressions": 77,
+      "ctr": 6.49,
+      "position": 5.1
+    },
+    {
+      "query": "vetonit lr+",
+      "clicks": 4,
+      "impressions": 363,
+      "ctr": 1.1,
+      "position": 7.5
+    },
+    {
+      "query": "греется вилка в розетке",
+      "clicks": 4,
+      "impressions": 42,
+      "ctr": 9.52,
+      "position": 1.4
+    },
+    {
+      "query": "грунт для пенопласта",
+      "clicks": 4,
+      "impressions": 41,
+      "ctr": 9.76,
+      "position": 3.7
+    },
+    {
+      "query": "грунтовка церезит ст 17",
+      "clicks": 4,
+      "impressions": 798,
+      "ctr": 0.5,
+      "position": 9.5
+    },
+    {
+      "query": "жидкое стекло применение",
+      "clicks": 4,
+      "impressions": 281,
+      "ctr": 1.42,
+      "position": 4.4
+    },
+    {
+      "query": "как отшлифовать бетонный пол в гараже",
+      "clicks": 4,
+      "impressions": 19,
+      "ctr": 21.05,
+      "position": 1.8
+    },
+    {
+      "query": "как правильно затягивать зажимы свп без поднятия плитки",
+      "clicks": 4,
+      "impressions": 38,
+      "ctr": 10.53,
+      "position": 8.4
+    },
+    {
+      "query": "клей для фасадных работ",
+      "clicks": 4,
+      "impressions": 36,
+      "ctr": 11.11,
+      "position": 11.4
+    },
+    {
+      "query": "пеноплекс как шумоизоляция",
+      "clicks": 4,
+      "impressions": 73,
+      "ctr": 5.48,
+      "position": 5.2
+    },
+    {
+      "query": "почему нагревается вилка в розетке",
+      "clicks": 4,
+      "impressions": 68,
+      "ctr": 5.88,
+      "position": 1.5
+    },
+    {
+      "query": "пробковый утеплитель",
+      "clicks": 4,
+      "impressions": 75,
+      "ctr": 5.33,
+      "position": 7.1
+    },
+    {
+      "query": "сухая стяжка кнауф",
+      "clicks": 4,
+      "impressions": 115,
+      "ctr": 3.48,
+      "position": 7.1
+    },
+    {
+      "query": "утепление гаража пеноплексом",
+      "clicks": 4,
+      "impressions": 66,
+      "ctr": 6.06,
+      "position": 5.3
+    },
+    {
+      "query": "чем склеить пенопласт",
+      "clicks": 4,
+      "impressions": 462,
+      "ctr": 0.87,
+      "position": 2.7
+    },
+    {
+      "query": "чем склеить пенопласт между собой",
+      "clicks": 4,
+      "impressions": 134,
+      "ctr": 2.99,
+      "position": 2.9
+    },
+    {
+      "query": "vetonit fast 4000 расход на 1м2",
+      "clicks": 3,
+      "impressions": 25,
+      "ctr": 12,
+      "position": 3.1
+    },
+    {
+      "query": "бетоноконтакт",
+      "clicks": 3,
+      "impressions": 584,
+      "ctr": 0.51,
+      "position": 8.2
+    },
+    {
+      "query": "ветонит 4000 калькулятор",
+      "clicks": 3,
+      "impressions": 10,
+      "ctr": 30,
+      "position": 1.8
+    },
+    {
+      "query": "ветонит 4000 расход",
+      "clicks": 3,
+      "impressions": 21,
+      "ctr": 14.29,
+      "position": 3.6
+    },
+    {
+      "query": "гвл на деревянный пол",
+      "clicks": 3,
+      "impressions": 22,
+      "ctr": 13.64,
+      "position": 1.9
+    },
+    {
+      "query": "герметик rich сколько сохнет",
+      "clicks": 3,
+      "impressions": 15,
+      "ctr": 20,
+      "position": 1.2
+    },
+    {
+      "query": "грунтовка для пенопласта",
+      "clicks": 3,
+      "impressions": 71,
+      "ctr": 4.23,
+      "position": 3.3
+    },
+    {
+      "query": "грунтовка по побелке",
+      "clicks": 3,
+      "impressions": 24,
+      "ctr": 12.5,
+      "position": 2.3
+    },
+    {
+      "query": "как закрепить подрозетник в бетонной стене",
+      "clicks": 3,
+      "impressions": 140,
+      "ctr": 2.14,
+      "position": 5.8
+    },
+    {
+      "query": "как наносить микроцемент в ванной",
+      "clicks": 3,
+      "impressions": 41,
+      "ctr": 7.32,
+      "position": 2.1
+    },
+    {
+      "query": "как прикрепить брус к круглой трубе",
+      "clicks": 3,
+      "impressions": 15,
+      "ctr": 20,
+      "position": 4.1
+    },
+    {
+      "query": "как соединить две доски по толщине",
+      "clicks": 3,
+      "impressions": 11,
+      "ctr": 27.27,
+      "position": 2.9
+    },
+    {
+      "query": "как утеплить потолок в деревянном доме",
+      "clicks": 3,
+      "impressions": 42,
+      "ctr": 7.14,
+      "position": 2.5
+    },
+    {
+      "query": "микроцемент в ванной",
+      "clicks": 3,
+      "impressions": 1297,
+      "ctr": 0.23,
+      "position": 9.3
+    },
+    {
+      "query": "мягкая отмостка",
+      "clicks": 3,
+      "impressions": 245,
+      "ctr": 1.22,
+      "position": 6.8
+    },
+    {
+      "query": "мягкая отмостка вокруг дома",
+      "clicks": 3,
+      "impressions": 105,
+      "ctr": 2.86,
+      "position": 6.1
+    },
+    {
+      "query": "незамерзайка для бетона",
+      "clicks": 3,
+      "impressions": 288,
+      "ctr": 1.04,
+      "position": 6.9
+    },
+    {
+      "query": "оргалит это",
+      "clicks": 3,
+      "impressions": 2212,
+      "ctr": 0.14,
+      "position": 6.3
+    },
+    {
+      "query": "пеноплекс для бани",
+      "clicks": 3,
+      "impressions": 49,
+      "ctr": 6.12,
+      "position": 5.5
+    },
+    {
+      "query": "ппс 20",
+      "clicks": 3,
+      "impressions": 49,
+      "ctr": 6.12,
+      "position": 4.7
+    },
+    {
+      "query": "профиль ud",
+      "clicks": 3,
+      "impressions": 50,
+      "ctr": 6,
+      "position": 4.4
+    },
+    {
+      "query": "расчет электропроводки в квартире",
+      "clicks": 3,
+      "impressions": 8,
+      "ctr": 37.5,
+      "position": 8
+    },
+    {
+      "query": "резка пенопласта",
+      "clicks": 3,
+      "impressions": 143,
+      "ctr": 2.1,
+      "position": 7.9
+    },
+    {
+      "query": "самодельный резак для пенопласта",
+      "clicks": 3,
+      "impressions": 31,
+      "ctr": 9.68,
+      "position": 5.3
+    },
+    {
+      "query": "силикатные пазогребневые плиты",
+      "clicks": 3,
+      "impressions": 144,
+      "ctr": 2.08,
+      "position": 8.1
+    },
+    {
+      "query": "скотч который не оставляет следов",
+      "clicks": 3,
+      "impressions": 140,
+      "ctr": 2.14,
+      "position": 4
+    },
+    {
+      "query": "станок для резки пенопласта своими руками",
+      "clicks": 3,
+      "impressions": 95,
+      "ctr": 3.16,
+      "position": 6.6
+    },
+    {
+      "query": "утепление ворот гаража пеноплексом",
+      "clicks": 3,
+      "impressions": 30,
+      "ctr": 10,
+      "position": 6.5
+    },
+    {
+      "query": "утепление потолка в гараже пеноплексом",
+      "clicks": 3,
+      "impressions": 23,
+      "ctr": 13.04,
+      "position": 6.6
+    },
+    {
+      "query": "чем дешево утеплить гараж",
+      "clicks": 3,
+      "impressions": 15,
+      "ctr": 20,
+      "position": 2.1
+    },
+    {
+      "query": "что входит в капитальный ремонт фасада многоквартирного дома",
+      "clicks": 3,
+      "impressions": 21,
+      "ctr": 14.29,
+      "position": 3.1
+    },
+    {
+      "query": "30 мм пеноплекса заменяет",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 14.29,
+      "position": 1.5
+    },
+    {
+      "query": "ceresit ct 17 инструкция",
+      "clicks": 2,
+      "impressions": 10,
+      "ctr": 20,
+      "position": 1.9
+    },
+    {
+      "query": "ud профиль",
+      "clicks": 2,
+      "impressions": 61,
+      "ctr": 3.28,
+      "position": 5.9
+    },
+    {
+      "query": "вилка с двумя плоскими контактами",
+      "clicks": 2,
+      "impressions": 15,
+      "ctr": 13.33,
+      "position": 9.2
+    },
+    {
+      "query": "выравнивание пола фанерой",
+      "clicks": 2,
+      "impressions": 49,
+      "ctr": 4.08,
+      "position": 4.8
+    },
+    {
+      "query": "гвлв это",
+      "clicks": 2,
+      "impressions": 394,
+      "ctr": 0.51,
+      "position": 5.8
+    },
+    {
+      "query": "гидроизоляция кнауф",
+      "clicks": 2,
+      "impressions": 220,
+      "ctr": 0.91,
+      "position": 9.9
+    },
+    {
+      "query": "для резки пенопласта своими руками",
+      "clicks": 2,
+      "impressions": 15,
+      "ctr": 13.33,
+      "position": 4.3
+    },
+    {
+      "query": "должна ли нагреваться вилка в розетке",
+      "clicks": 2,
+      "impressions": 35,
+      "ctr": 5.71,
+      "position": 1.9
+    },
+    {
+      "query": "дренаж вокруг дома",
+      "clicks": 2,
+      "impressions": 237,
+      "ctr": 0.84,
+      "position": 8.5
+    },
+    {
+      "query": "дюбель гвоздь 6х40",
+      "clicks": 2,
+      "impressions": 880,
+      "ctr": 0.23,
+      "position": 9
+    },
+    {
+      "query": "если греется вилка в розетке",
+      "clicks": 2,
+      "impressions": 8,
+      "ctr": 25,
+      "position": 1.1
+    },
+    {
+      "query": "жби гараж",
+      "clicks": 2,
+      "impressions": 20,
+      "ctr": 10,
+      "position": 7.2
+    },
+    {
+      "query": "изоспан б",
+      "clicks": 2,
+      "impressions": 212,
+      "ctr": 0.94,
+      "position": 8.6
+    },
+    {
+      "query": "инструменты для резки пенопласта",
+      "clicks": 2,
+      "impressions": 3,
+      "ctr": 66.67,
+      "position": 7.7
+    },
+    {
+      "query": "как бюджетно утеплить гараж",
+      "clicks": 2,
+      "impressions": 16,
+      "ctr": 12.5,
+      "position": 1.8
+    },
+    {
+      "query": "как грунтовать гипсокартон",
+      "clicks": 2,
+      "impressions": 25,
+      "ctr": 8,
+      "position": 1.8
+    },
+    {
+      "query": "как заточить перо по дереву",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 14.29,
+      "position": 5.4
+    },
+    {
+      "query": "как клеить сетку под шпаклевку",
+      "clicks": 2,
+      "impressions": 23,
+      "ctr": 8.7,
+      "position": 6
+    },
+    {
+      "query": "как ложить пеноблок плашмя или на ребро",
+      "clicks": 2,
+      "impressions": 4,
+      "ctr": 50,
+      "position": 1
+    },
+    {
+      "query": "как утеплить гараж",
+      "clicks": 2,
+      "impressions": 78,
+      "ctr": 2.56,
+      "position": 7.9
+    },
+    {
+      "query": "как утеплить расширительный бак на чердаке",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 14.29,
+      "position": 2.9
+    },
+    {
+      "query": "какие клинья использовать для точной регулировки ряда",
+      "clicks": 2,
+      "impressions": 27,
+      "ctr": 7.41,
+      "position": 3.8
+    },
+    {
+      "query": "какой малярный скотч не оставляет следов",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 14.29,
+      "position": 2.1
+    },
+    {
+      "query": "калькулятор наливного пола ветонит",
+      "clicks": 2,
+      "impressions": 9,
+      "ctr": 22.22,
+      "position": 2.3
+    },
+    {
+      "query": "качественные защитные очки",
+      "clicks": 2,
+      "impressions": 9,
+      "ctr": 22.22,
+      "position": 6.9
+    },
+    {
+      "query": "клей для гипсокартона на стену",
+      "clicks": 2,
+      "impressions": 165,
+      "ctr": 1.21,
+      "position": 7.6
+    },
+    {
+      "query": "клей для пенопласта",
+      "clicks": 2,
+      "impressions": 424,
+      "ctr": 0.47,
+      "position": 7.7
+    },
+    {
+      "query": "клей для потолочного плинтуса из пенопласта",
+      "clicks": 2,
+      "impressions": 56,
+      "ctr": 3.57,
+      "position": 7.1
+    },
+    {
+      "query": "кнауф акустик 50 мм",
+      "clicks": 2,
+      "impressions": 97,
+      "ctr": 2.06,
+      "position": 7.4
+    },
+    {
+      "query": "кнауф сапфир отличие от обычного",
+      "clicks": 2,
+      "impressions": 32,
+      "ctr": 6.25,
+      "position": 1.3
+    },
+    {
+      "query": "контур заземления",
+      "clicks": 2,
+      "impressions": 269,
+      "ctr": 0.74,
+      "position": 7.9
+    },
+    {
+      "query": "малярная лента которая не оставляет следов",
+      "clicks": 2,
+      "impressions": 14,
+      "ctr": 14.29,
+      "position": 4.1
+    },
+    {
+      "query": "малярная сетка под штукатурку",
+      "clicks": 2,
+      "impressions": 17,
+      "ctr": 11.76,
+      "position": 6
+    },
+    {
+      "query": "малярный скотч который не оставляет следов",
+      "clicks": 2,
+      "impressions": 84,
+      "ctr": 2.38,
+      "position": 2.4
+    }
+  ],
+  "top_pages": [
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-garazha-iznutri-top-5-deshevyh-i-effektivnyh-sposobov-2025-goda",
+      "clicks": 247,
+      "impressions": 7264,
+      "ctr": 3.4,
+      "position": 5.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/protivomoroznye-dobavki-dlya-fundamenta-top-5-sostavov-chtoby-beton-ne-zamerz-do-25c",
+      "clicks": 188,
+      "impressions": 5607,
+      "ctr": 3.35,
+      "position": 5.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/grunt-tserezit-st17-polnoe-rukovodstvo-po-primeneniyu-i-vyboru",
+      "clicks": 143,
+      "impressions": 16647,
+      "ctr": 0.86,
+      "position": 6.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-ukladyvat-folgirovannyy-uteplitel-3-mm-penofol-pod-teplyy-pol-folgoy-vverh-ili-vniz",
+      "clicks": 119,
+      "impressions": 8223,
+      "ctr": 1.45,
+      "position": 6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kakimi-kleyami-mozhno-skleit-penoplast-polnyy-gid-2026",
+      "clicks": 110,
+      "impressions": 7619,
+      "ctr": 1.44,
+      "position": 4.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-krepit-tyazhelye-predmety-na-gipsokartonnye-steny-sekrety-nadezhnosti-i-pravilnogo-vybora-krepezha",
+      "clicks": 107,
+      "impressions": 4856,
+      "ctr": 2.2,
+      "position": 4.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/zhidkoe-steklo-v-stroitelstve-10-sposobov-primeneniya-o-kotoryh-vy-ne-znali",
+      "clicks": 101,
+      "impressions": 8917,
+      "ctr": 1.13,
+      "position": 7.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-mozhno-sdelat-samodelnyy-instrument-dlya-rezki-penoplasta-poshagovoe-rukovodstvo-2026",
+      "clicks": 87,
+      "impressions": 2893,
+      "ctr": 3.01,
+      "position": 7.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-dachi-na-zimu-5-proverennyh-metodov-s-vygodoy-dlya-koshelka-i-komforta",
+      "clicks": 73,
+      "impressions": 1486,
+      "ctr": 4.91,
+      "position": 7.7
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-uteplit-garazh-penopleksom-sozdaem-komfortnye-usloviya-dlya-avtomobilya-i-raboty",
+      "clicks": 72,
+      "impressions": 2705,
+      "ctr": 2.66,
+      "position": 7.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/vybor-malyarnogo-skotcha-kakoy-ne-ostavlyaet-sledov-kleya-i-ne-rvet-oboi-polnyy-gid-2025",
+      "clicks": 70,
+      "impressions": 4215,
+      "ctr": 1.66,
+      "position": 4.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/shumoizolyatsiya-s-pomoschyu-penopleksa-mify-i-realnost",
+      "clicks": 69,
+      "impressions": 2606,
+      "ctr": 2.65,
+      "position": 5.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/gruntovka-dlya-melyaschihsya-poverhnostey-kak-zakrepit-staruyu-pobelku",
+      "clicks": 67,
+      "impressions": 2195,
+      "ctr": 3.05,
+      "position": 4.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kontur-zazemleniya-chastnogo-doma-shema-montazha-shtyrey-i-vybor-polosy-blog-stroy-materiali-24ru",
+      "clicks": 65,
+      "impressions": 5553,
+      "ctr": 1.17,
+      "position": 7.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/pochemu-greetsya-vilka-v-rozetke-i-kak-pravilno-zamenit-eyo-na-kauchukovuyu-silovuyu",
+      "clicks": 64,
+      "impressions": 3080,
+      "ctr": 2.08,
+      "position": 4.5
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-vybrat-tolschinu-penopleksa-dlya-raznyh-klimaticheskih-zon-rossii",
+      "clicks": 62,
+      "impressions": 5624,
+      "ctr": 1.1,
+      "position": 5.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/knauf-superpol-ili-klassicheskaya-styazhka-chestnoe-sravnenie-vesa-tseny-i-skorosti-montazha",
+      "clicks": 58,
+      "impressions": 3219,
+      "ctr": 1.8,
+      "position": 6.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-gkl-na-kley-kak-vyrovnyat-steny-bez-karkasa-i-sohranit-poleznuyu-ploschad",
+      "clicks": 58,
+      "impressions": 4607,
+      "ctr": 1.26,
+      "position": 6.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/penopleks-30-mm-ili-50-mm-hvatit-li-utepleniya-dlya-lodzhii-v-panelke-mosrentgena-gid-2025",
+      "clicks": 57,
+      "impressions": 1601,
+      "ctr": 3.56,
+      "position": 4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-rasschitat-tolschinu-uteplitelya-dlya-pola-7-klyuchevyh-faktorov-i-aktualnye-normy-2026-goda",
+      "clicks": 54,
+      "impressions": 3357,
+      "ctr": 1.61,
+      "position": 5.7
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/penopleks-v-bane-i-saune-tonkosti-teploizolyatsii-vlazhnyh-pomescheniy",
+      "clicks": 52,
+      "impressions": 1453,
+      "ctr": 3.58,
+      "position": 5.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/shpaklevka-naruzhnyh-uglov-kak-pravilno-ustanovit-perforirovannyy-ugolok-dlya-idealno-rovnyh-sten",
+      "clicks": 52,
+      "impressions": 3768,
+      "ctr": 1.38,
+      "position": 6.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/chem-uteplit-kryshku-septika-na-zimu-luchshie-materialy-i-tehnologii",
+      "clicks": 50,
+      "impressions": 901,
+      "ctr": 5.55,
+      "position": 6.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/nalivnoy-pol-vetonit-4000-kalkulyator-rashoda-i-7-sekretov-idealnogo-tonkogo-sloya",
+      "clicks": 49,
+      "impressions": 3087,
+      "ctr": 1.59,
+      "position": 6.5
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-usilit-dvernoy-proem-v-peregorodke-iz-profilya-stoechnogo-ps-50h50-knauf",
+      "clicks": 48,
+      "impressions": 1603,
+      "ctr": 2.99,
+      "position": 5.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/gruntovka-dlya-penoplasta-pod-pokrasku-polnyy-gid-po-vyboru-i-tehnologii-2026",
+      "clicks": 47,
+      "impressions": 1224,
+      "ctr": 3.84,
+      "position": 4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/klinya-montazhnye-5-rokovyh-oshibok-ustanovki-okon-i-dverey-kotorye-vylezut-cherez-god",
+      "clicks": 47,
+      "impressions": 1216,
+      "ctr": 3.87,
+      "position": 5.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-sten-iznutri-penopleksom-kogda-eto-opravdano-i-kak-izbezhat-kondensata",
+      "clicks": 46,
+      "impressions": 3769,
+      "ctr": 1.22,
+      "position": 6.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/gklz-sapfir-protiv-obychnogo-gkl-stoit-li-pereplachivat-za-bronirovannyy-gipsokarton",
+      "clicks": 42,
+      "impressions": 1454,
+      "ctr": 2.89,
+      "position": 3.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-uteplit-rasshiritelnyy-bak-sposoby-zaschity-ot-zamerzaniya-v-sistemah-otopleniya",
+      "clicks": 42,
+      "impressions": 1093,
+      "ctr": 3.84,
+      "position": 4.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/osobennosti-utepleniya-potolka-v-derevyannom-dome-tehnologii-i-nyuansy-2026-goda",
+      "clicks": 42,
+      "impressions": 1555,
+      "ctr": 2.7,
+      "position": 6.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-vypolnit-uteplenie-cherdachnogo-perekrytiya-tehnologiya-2026-i-razbor-oshibok",
+      "clicks": 41,
+      "impressions": 2170,
+      "ctr": 1.89,
+      "position": 7.5
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-pola-penopleksom-tehnologii-materialy-i-raschety-dlya-komforta-vashego-doma",
+      "clicks": 41,
+      "impressions": 2710,
+      "ctr": 1.51,
+      "position": 8.5
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-podokonnika-svoimi-rukami-instruktsiya-2025-chtoby-navsegda-zabyt-o-skvoznyakah-i-promerzanii",
+      "clicks": 40,
+      "impressions": 3382,
+      "ctr": 1.18,
+      "position": 8.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/raschet-neobhodimogo-kolichestva-penopleksa-ekonomim-byudzhet-bez-poteri-kachestva",
+      "clicks": 40,
+      "impressions": 4730,
+      "ctr": 0.85,
+      "position": 5.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D0%BD%D0%BE%D1%81%D0%B8%D1%82%D1%81%D1%8F-%D0%B3%D0%B8%D0%B4%D1%80%D0%BE%D0%B8%D0%B7%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F-%D0%BA%D0%BD%D0%B0%D1%83%D1%84-%D1%84%D0%BB%D1%8D%D1%85%D0%B5%D0%BD%D0%B4%D0%B8%D1%85%D1%82-%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-%D0%BE%D1%82-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2",
+      "clicks": 38,
+      "impressions": 3393,
+      "ctr": 1.12,
+      "position": 6.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/mikrotsement-v-otdelke-sanuzla-poshagovyy-gayd-po-naneseniyu-vmesto-plitki",
+      "clicks": 38,
+      "impressions": 4168,
+      "ctr": 0.91,
+      "position": 7.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-installyatsii-k-stene-iz-penobloka-vybiraem-krepezh-kotoryy-ne-vyrvet",
+      "clicks": 38,
+      "impressions": 2340,
+      "ctr": 1.62,
+      "position": 7.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-krepit-gvl-k-derevyannomu-osnovaniyu-na-samorezy-dlya-gvl-39h25-pri-ustroystve-suhogo-pola-s-penoplastom",
+      "clicks": 37,
+      "impressions": 1894,
+      "ctr": 1.95,
+      "position": 5.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-gipsokartona-bez-karkasa-mify-i-realnost-kleevogo-sposoba-krepleniya",
+      "clicks": 37,
+      "impressions": 1790,
+      "ctr": 2.07,
+      "position": 8.7
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-pvh-paneley-v-neotaplivaemom-pomeschenii-sekrety-dolgovechnosti-i-zaschity-ot-deformatsii",
+      "clicks": 37,
+      "impressions": 2879,
+      "ctr": 1.29,
+      "position": 7.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/stroitelstvo-pogreba-svoimi-rukami-ot-kotlovana-do-ventilyatsii",
+      "clicks": 37,
+      "impressions": 3244,
+      "ctr": 1.14,
+      "position": 9.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-udlinit-profil-stoechnyy-ps-100h50-knauf-dlya-peregorodok-vyshe-3-metrov-tehnologiya-sraschivaniya",
+      "clicks": 36,
+      "impressions": 839,
+      "ctr": 4.29,
+      "position": 4.7
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-ulozhit-plita-osb-3-912502500-mm-vlagostoykaya-pod-myagkuyu-krovlyu-zazory-shag-obreshetki-i-vybor-krepezha",
+      "clicks": 36,
+      "impressions": 1733,
+      "ctr": 2.08,
+      "position": 4.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-penoplasta-na-fasad-osobennosti-raboty-pri-nizkih-temperaturah-i-v-mezhsezonie",
+      "clicks": 36,
+      "impressions": 1233,
+      "ctr": 2.92,
+      "position": 5
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-krepit-profil-napravlyayuschiy-pn-50h40-knauf-k-polu-i-potolku-poshagovaya-tehnologiya-montazha",
+      "clicks": 34,
+      "impressions": 1803,
+      "ctr": 1.89,
+      "position": 6.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-sten-snaruzhi-folgirovannym-uteplitelem-polnoe-rukovodstvo-2026-goda",
+      "clicks": 34,
+      "impressions": 2475,
+      "ctr": 1.37,
+      "position": 6.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/vetonit-lr-osobennosti-primeneniya-i-tehnicheskie-harakteristiki-finishnoy-shpaklevki",
+      "clicks": 34,
+      "impressions": 4288,
+      "ctr": 0.79,
+      "position": 6.7
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-uteplit-rassadu-podruchnymi-materialami-effektivnye-sposoby-2026-goda",
+      "clicks": 32,
+      "impressions": 515,
+      "ctr": 6.21,
+      "position": 3.5
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-zakrepit-derevyannyy-brus-50-mm-k-metallicheskomu-profilyu-na-samorezy-po-metallu-42h90-instruktsiya-i-raschety-2026",
+      "clicks": 32,
+      "impressions": 769,
+      "ctr": 4.16,
+      "position": 5.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kapitalnyy-remont-fasada-spisok-rabot-i-normy-2026-goda",
+      "clicks": 32,
+      "impressions": 1018,
+      "ctr": 3.14,
+      "position": 7.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-pola-v-bane-na-svayah-top-5-materialov-i-tehnologiya-2026-goda",
+      "clicks": 32,
+      "impressions": 1457,
+      "ctr": 2.2,
+      "position": 7.5
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-rezat-osb-3-plitu-12-mm-doma-5-shagov-dlya-novichka-v-2026-godu",
+      "clicks": 31,
+      "impressions": 1668,
+      "ctr": 1.86,
+      "position": 4.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/germetizatsiya-primykaniya-truby-dymohoda-master-flesh-ili-lenty-kak-izbezhat-protechek",
+      "clicks": 29,
+      "impressions": 1527,
+      "ctr": 1.9,
+      "position": 7.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/gidroizolyatsiya-kolodtsa-iz-betonnyh-kolets-chem-zadelat-styki-chtoby-voda-ostavalas-chistoy",
+      "clicks": 29,
+      "impressions": 1358,
+      "ctr": 2.14,
+      "position": 8.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/razrushitel-mifov-5-fatalnyh-oshibok-pri-gruntovanii-sten-i-pochemu-betonokontakt-respekt-10kg-spaset-vash-remont",
+      "clicks": 29,
+      "impressions": 1679,
+      "ctr": 1.73,
+      "position": 6.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/zvukoizolyatsiya-rozetok-v-mezhkvartirnyh-stenah-kak-ubrat-effekt-soseda-s-pomoschyu-spetsializirovannyh-korobov",
+      "clicks": 29,
+      "impressions": 1390,
+      "ctr": 2.09,
+      "position": 7.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/%D0%BA%D0%B0%D0%BA-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B7%D0%B5%D1%82%D0%BD%D0%B8%D0%BA-%D0%B2-%D0%B1%D0%B5%D1%82%D0%BE%D0%BD-%D0%BF%D0%BE%D1%88%D0%B0%D0%B3%D0%BE%D0%B2%D0%BE%D0%B5-%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2",
+      "clicks": 28,
+      "impressions": 5886,
+      "ctr": 0.48,
+      "position": 7.7
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-peregorodok-iz-stekloblokov-v-sovremennom-interiere-armirovanie-i-zatirka",
+      "clicks": 28,
+      "impressions": 1269,
+      "ctr": 2.21,
+      "position": 6.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-skrytogo-plintusa-nyuansy-podgotovki-sten-i-stykovki-s-napolnym-pokrytiem",
+      "clicks": 28,
+      "impressions": 1754,
+      "ctr": 1.6,
+      "position": 7.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/element-pola-knauf-superpol-tehnologiya-idealnogo-osnovaniya-dlya-finishnogo-pokrytiya",
+      "clicks": 27,
+      "impressions": 1234,
+      "ctr": 2.19,
+      "position": 6.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-nanosit-olifu-na-derevo-chtoby-ona-sluzhila-20-let-master-klass-raboty-s-olifoy-10l",
+      "clicks": 27,
+      "impressions": 1529,
+      "ctr": 1.77,
+      "position": 6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/podgotovka-derevyannogo-pola-pod-plitku-kak-sdelat-zhestkoe-osnovanie-kotoroe-ne-tresnet",
+      "clicks": 27,
+      "impressions": 1581,
+      "ctr": 1.71,
+      "position": 7.7
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/ustanovka-rakoviny-v-vannoy-ili-na-kuhne-vidy-sposoby-montazha-i-podklyuchenie-svoimi-rukami",
+      "clicks": 27,
+      "impressions": 2323,
+      "ctr": 1.16,
+      "position": 9.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-otkosov-plastikovyh-okon-iznutri-sendvich-paneli-ili-ekstrudirovannyy-penopolistirol",
+      "clicks": 27,
+      "impressions": 1902,
+      "ctr": 1.42,
+      "position": 7.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/%D0%B7%D0%B0%D1%87%D0%B5%D0%BC-%D0%BD%D1%83%D0%B6%D0%BD%D0%B0-%D1%81%D0%B5%D1%82%D0%BA%D0%B0-%D0%BC%D0%B0%D0%BB%D1%8F%D1%80%D0%BD%D0%B0%D1%8F-55-%D0%BC%D0%BC-%D0%B8-%D0%BA%D0%B0%D0%BA-%D0%B5%D1%91-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%8F%D1%82%D1%8C",
+      "clicks": 26,
+      "impressions": 3150,
+      "ctr": 0.83,
+      "position": 7.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/instrumenty-dlya-rovnoy-rezki-penoplasta-gid-2026",
+      "clicks": 26,
+      "impressions": 2418,
+      "ctr": 1.08,
+      "position": 8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/pochemu-ne-rekomenduetsya-klast-paroizolyatsiyu-pod-uteplitel-dlya-pola-mnenie-ekspertov",
+      "clicks": 26,
+      "impressions": 1013,
+      "ctr": 2.57,
+      "position": 6.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/%D0%BA%D0%B0%D0%BA-%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C-%D0%B8-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9-%D0%BF%D0%B0%D1%82%D1%80%D0%BE%D0%BD-%D0%B527-%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5-%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%B4%D0%BB%D1%8F-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F",
+      "clicks": 25,
+      "impressions": 2133,
+      "ctr": 1.17,
+      "position": 6.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/betonokontakt-kogda-etot-grunt-zhiznenno-neobhodim-a-kogda-on-razrushit-vash-remont",
+      "clicks": 25,
+      "impressions": 3231,
+      "ctr": 0.77,
+      "position": 7.5
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/chem-nadezhno-krepit-pryamoy-podves-knauf-k-betonnomu-potolku-chtoby-karkas-ne-provis",
+      "clicks": 25,
+      "impressions": 637,
+      "ctr": 3.92,
+      "position": 6.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-zakrepit-brus-50h50-mm-na-samorez-po-derevu-65-mm-pri-ustroystve-lag-pola-instruktsiya-i-raschety",
+      "clicks": 25,
+      "impressions": 822,
+      "ctr": 3.04,
+      "position": 5.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/obustroystvo-kotelnoy-v-chastnom-dome-trebovaniya-gazovyh-sluzhb-k-otdelke-i-ventilyatsii-stroy-materiali-24ru",
+      "clicks": 25,
+      "impressions": 2856,
+      "ctr": 0.88,
+      "position": 9.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/pochemu-vazhno-soblyudat-ventilyatsionnyy-zazor-pri-ukladke-paroizolyatsii-gid-po-zaschite-ot-kondensata",
+      "clicks": 25,
+      "impressions": 1128,
+      "ctr": 2.22,
+      "position": 5.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/profil-napravlyayuschiy-pn-28h27-knauf-gid-po-montazhu-i-primeneniyu",
+      "clicks": 25,
+      "impressions": 1465,
+      "ctr": 1.71,
+      "position": 6.4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/shlifovka-betonnogo-pola-v-garazhe-svoimi-rukami-vybiraem-almaznye-chashki-i-obespylivayuschie-propitki",
+      "clicks": 25,
+      "impressions": 1476,
+      "ctr": 1.69,
+      "position": 7.7
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-keramzitom-gde-etot-metod-vse-esche-aktualen-v-2025-godu-polnyy-razbor",
+      "clicks": 25,
+      "impressions": 2049,
+      "ctr": 1.22,
+      "position": 6.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/v-kakih-proportsiyah-zameshivat-ogneupornuyu-shamotnuyu-glinu-germes-20-kg-dlya-kladki-pechi-chtoby-shvy-ne-treskalis",
+      "clicks": 25,
+      "impressions": 1750,
+      "ctr": 1.43,
+      "position": 6.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/vidy-profiley-dlya-gipsokartona-chem-otlichaetsya-cd-ot-ud-i-kak-otlichit-kachestvennyy-metall-ot-folgi",
+      "clicks": 25,
+      "impressions": 1311,
+      "ctr": 1.91,
+      "position": 5.8
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/nuzhna-li-paroizolyatsiya-pri-uteplenii-brusovogo-doma-iznutri-esli-snaruzhi-shvy-zadelany-germetikom",
+      "clicks": 24,
+      "impressions": 1125,
+      "ctr": 2.13,
+      "position": 4
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/rezka-penoplasta-nagretoy-provolokoy-preimuschestva-i-nedostatki-metoda-stroy-materiali-24ru",
+      "clicks": 24,
+      "impressions": 958,
+      "ctr": 2.51,
+      "position": 7.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/silikonovyy-germetik-rich-vysyhanie-i-adgeziya-pri-nizkih-temperaturah-test-v-morozilke",
+      "clicks": 24,
+      "impressions": 3131,
+      "ctr": 0.77,
+      "position": 6.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-rasschitat-shag-lag-i-ulozhit-fanera-fk-stroitelnaya-1815251525-mm-na-chernovoy-pol",
+      "clicks": 23,
+      "impressions": 899,
+      "ctr": 2.56,
+      "position": 5.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-ulozhit-tssp-1612003200-mm-na-lagi-raschet-shaga-krepezh-i-deformatsionnye-zazory",
+      "clicks": 23,
+      "impressions": 480,
+      "ctr": 4.79,
+      "position": 4.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/vybor-kraski-dlya-radiatorov-otopleniya-chtoby-ne-pozheltela-cherez-mesyats",
+      "clicks": 23,
+      "impressions": 1970,
+      "ctr": 1.17,
+      "position": 7.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/dolgovechnost-penopleksa-skolko-let-prosluzhit-uteplitel-bez-poteri-svoystv",
+      "clicks": 22,
+      "impressions": 797,
+      "ctr": 2.76,
+      "position": 4.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-otlichit-originalnyy-penopleks-ot-poddelki-sovety-ekspertov",
+      "clicks": 22,
+      "impressions": 295,
+      "ctr": 7.46,
+      "position": 5.3
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/tenevoy-profil-dlya-potolka-iz-gkl-kak-sozdat-effekt-paryaschego-potolka-i-zabyt-o-plintusah",
+      "clicks": 22,
+      "impressions": 910,
+      "ctr": 2.42,
+      "position": 8.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/zaschita-gazobetona-ot-uf-izlucheniya-skolko-dom-mozhet-prostoyat-bez-otdelki-fasada-na-samom-dele",
+      "clicks": 22,
+      "impressions": 1418,
+      "ctr": 1.55,
+      "position": 5.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/%D1%88%D0%BF%D0%B0%D0%BA%D0%BB%D0%B5%D0%B2%D0%BA%D0%B0-%D1%80%D0%BE%D1%82%D0%B1%D0%B0%D0%BD%D0%B4-%D0%BF%D0%B0%D1%81%D1%82%D0%B0-18-%D0%BA%D0%B3-%D0%B2%D1%81%D1%91-%D1%87%D1%82%D0%BE-%D0%BD%D1%83%D0%B6%D0%BD%D0%BE-%D0%B7%D0%BD%D0%B0%D1%82%D1%8C",
+      "clicks": 21,
+      "impressions": 2401,
+      "ctr": 0.87,
+      "position": 6.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/chem-nelzya-skleivat-penoplast-i-na-chto-kleit-potolochnye-plintusy-polnyy-gid-po-montazhu-2026",
+      "clicks": 21,
+      "impressions": 2384,
+      "ctr": 0.88,
+      "position": 6.2
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-navsegda-izbavitsya-ot-pleseni-i-gribka-na-stenah-professionalnye-sredstva-i-metody",
+      "clicks": 21,
+      "impressions": 2063,
+      "ctr": 1.02,
+      "position": 8.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-vosstanovit-mineralnuyu-vatu-posle-namokaniya-ekspertnye-sposoby-reanimatsii-uteplitelya-v-2026-godu",
+      "clicks": 21,
+      "impressions": 1342,
+      "ctr": 1.56,
+      "position": 5.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/%D0%BA%D0%B0%D0%BA-%D0%B4%D0%BE%D0%BB%D0%B3%D0%BE-%D1%81%D0%BE%D1%85%D0%BD%D0%B5%D1%82-%D0%B3%D1%80%D1%83%D0%BD%D1%82-%D1%8D%D0%BC%D0%B0%D0%BB%D1%8C-3-%D0%B2-1",
+      "clicks": 20,
+      "impressions": 2078,
+      "ctr": 0.96,
+      "position": 6.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/betonokontakt-ceresit-st-19-ekspertnyy-obzor-i-primenenie-v-2026-godu",
+      "clicks": 20,
+      "impressions": 1120,
+      "ctr": 1.79,
+      "position": 5.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/futerovka-topki-tverdotoplivnoy-pechi-tehnologiya-kladki-temperaturnye-zazory-i-raschet-s-ispolzovaniem-shamotnogo-kirpicha-sh-8",
+      "clicks": 20,
+      "impressions": 895,
+      "ctr": 2.23,
+      "position": 5.9
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/izospan-a-polnyy-gid-po-paroizolyatsii-dlya-vashego-doma",
+      "clicks": 20,
+      "impressions": 2289,
+      "ctr": 0.87,
+      "position": 7.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-prolozhit-provod-pvs-215-po-stene-s-penoplastom-pravila-pozharobezopasnogo-montazha-osvescheniya",
+      "clicks": 20,
+      "impressions": 1129,
+      "ctr": 1.77,
+      "position": 6.1
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kley-litokol-k80-podrobnyy-obzor-i-sravnenie-2026",
+      "clicks": 20,
+      "impressions": 1666,
+      "ctr": 1.2,
+      "position": 6.6
+    },
+    {
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-naruzhnoy-akvapaneli-knauf-24001200125-mm-tehnologiya-sborki-fasadnogo-karkasa-i-zaschity-ot-vlagi",
+      "clicks": 20,
+      "impressions": 837,
+      "ctr": 2.39,
+      "position": 6.6
+    }
+  ],
+  "recommendations": [
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 16647 показов, CTR составляет 0.86% при средней позиции 6.3.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/grunt-tserezit-st17-polnoe-rukovodstvo-po-primeneniyu-i-vyboru"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 8223 показов, CTR составляет 1.45% при средней позиции 6.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-pravilno-ukladyvat-folgirovannyy-uteplitel-3-mm-penofol-pod-teplyy-pol-folgoy-vverh-ili-vniz"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 7619 показов, CTR составляет 1.44% при средней позиции 4.4.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kakimi-kleyami-mozhno-skleit-penoplast-polnyy-gid-2026"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 8917 показов, CTR составляет 1.13% при средней позиции 7.3.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/zhidkoe-steklo-v-stroitelstve-10-sposobov-primeneniya-o-kotoryh-vy-ne-znali"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 5553 показов, CTR составляет 1.17% при средней позиции 7.1.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kontur-zazemleniya-chastnogo-doma-shema-montazha-shtyrey-i-vybor-polosy-blog-stroy-materiali-24ru"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 5624 показов, CTR составляет 1.1% при средней позиции 5.6.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/kak-vybrat-tolschinu-penopleksa-dlya-raznyh-klimaticheskih-zon-rossii"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 4607 показов, CTR составляет 1.26% при средней позиции 6.6.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-gkl-na-kley-kak-vyrovnyat-steny-bez-karkasa-i-sohranit-poleznuyu-ploschad"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 3768 показов, CTR составляет 1.38% при средней позиции 6.9.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/shpaklevka-naruzhnyh-uglov-kak-pravilno-ustanovit-perforirovannyy-ugolok-dlya-idealno-rovnyh-sten"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 3769 показов, CTR составляет 1.22% при средней позиции 6.9.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-sten-iznutri-penopleksom-kogda-eto-opravdano-i-kak-izbezhat-kondensata"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 3382 показов, CTR составляет 1.18% при средней позиции 8.3.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-podokonnika-svoimi-rukami-instruktsiya-2025-chtoby-navsegda-zabyt-o-skvoznyakah-i-promerzanii"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 4730 показов, CTR составляет 0.85% при средней позиции 5.8.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/raschet-neobhodimogo-kolichestva-penopleksa-ekonomim-byudzhet-bez-poteri-kachestva"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 3393 показов, CTR составляет 1.12% при средней позиции 6.6.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/%D0%BA%D0%B0%D0%BA-%D0%BD%D0%B0%D0%BD%D0%BE%D1%81%D0%B8%D1%82%D1%81%D1%8F-%D0%B3%D0%B8%D0%B4%D1%80%D0%BE%D0%B8%D0%B7%D0%BE%D0%BB%D1%8F%D1%86%D0%B8%D1%8F-%D0%BA%D0%BD%D0%B0%D1%83%D1%84-%D1%84%D0%BB%D1%8D%D1%85%D0%B5%D0%BD%D0%B4%D0%B8%D1%85%D1%82-%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-%D0%BE%D1%82-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 4168 показов, CTR составляет 0.91% при средней позиции 7.6.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/mikrotsement-v-otdelke-sanuzla-poshagovyy-gayd-po-naneseniyu-vmesto-plitki"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 2879 показов, CTR составляет 1.29% при средней позиции 7.9.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/montazh-pvh-paneley-v-neotaplivaemom-pomeschenii-sekrety-dolgovechnosti-i-zaschity-ot-deformatsii"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 3244 показов, CTR составляет 1.14% при средней позиции 9.1.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/stroitelstvo-pogreba-svoimi-rukami-ot-kotlovana-do-ventilyatsii"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 2475 показов, CTR составляет 1.37% при средней позиции 6.9.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-sten-snaruzhi-folgirovannym-uteplitelem-polnoe-rukovodstvo-2026-goda"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 4288 показов, CTR составляет 0.79% при средней позиции 6.7.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/vetonit-lr-osobennosti-primeneniya-i-tehnicheskie-harakteristiki-finishnoy-shpaklevki"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 5886 показов, CTR составляет 0.48% при средней позиции 7.7.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/%D0%BA%D0%B0%D0%BA-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D0%B7%D0%B5%D1%82%D0%BD%D0%B8%D0%BA-%D0%B2-%D0%B1%D0%B5%D1%82%D0%BE%D0%BD-%D0%BF%D0%BE%D1%88%D0%B0%D0%B3%D0%BE%D0%B2%D0%BE%D0%B5-%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 2323 показов, CTR составляет 1.16% при средней позиции 9.2.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/ustanovka-rakoviny-v-vannoy-ili-na-kuhne-vidy-sposoby-montazha-i-podklyuchenie-svoimi-rukami"
+    },
+    {
+      "source": "gsc",
+      "severity": "high",
+      "title": "Низкий CTR страницы",
+      "message": "Страница получила 1902 показов, CTR составляет 1.42% при средней позиции 7.3.",
+      "recommendation": "Проверить соответствие title и description поисковому запросу и намерению пользователя.",
+      "url": "https://stroy-materiali-24.ru/blogs/blog/uteplenie-otkosov-plastikovyh-okon-iznutri-sendvich-paneli-ili-ekstrudirovannyy-penopolistirol"
+    }
+  ],
   "notes": [
     "Данные разных поисковых систем и систем аналитики не суммируются. Отсутствующие показатели не заменяются нулями.",
-    "Для статистики Яндекс Вебмастера используется период с задержкой 7 дней: 2026-10-30 — 2026-11-26.",
-    "Microsoft Clarity: {\"query\":\"Aggregates for non-bot sessions over the last 28 days (from '2026/11/06' to '2026/12/04'), including total users, total sessions, total page views, average session duration, and percentages of engagement issues (dead clicks, rage clicks, quick backs, excessive scrolling).\",\"data\":[{\"TotalUsers\":23543,\"TotalSessions\":26157,\"TotalPageViews\":26185,\"AvgSessionDurationInSeconds\":181.28,\"DeadClickPercent\":9.39,\"RageClickPercent\":0.11,\"QuickbackPercent\":1.5,\"ExcessiveScrollPercent\":0}],\"dataErrorType\":0}",
-    "Сравнение с предыдущим сохранённым снимком (2026-12-03): visits -347, users -311"
+    "Для статистики Яндекс Вебмастера используется период с задержкой 7 дней: 2026-10-31 — 2026-11-27.",
+    "Сравнение с предыдущим сохранённым снимком (2026-12-04): visits -463, users -431"
   ]
 }
