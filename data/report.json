@@ -1,18 +1,17 @@
 {
-  "generated_at": "2026-12-09T19:05:51.536016+00:00",
+  "generated_at": "2026-12-10T20:59:20.583539+00:00",
   "sources": [
-    "store",
     "avito_items",
     "avito_stats"
   ],
   "freshness": {
-    "store": "fresh",
+    "store": "error",
     "avito_items": "fresh",
     "avito_stats": "fresh"
   },
   "store_products_count": 1529,
-  "avito_items_count": 457,
-  "avito_stats_count": 469,
+  "avito_items_count": 458,
+  "avito_stats_count": 476,
   "recommendations": [
     {
       "source": "store",
@@ -9380,7 +9379,7 @@
       "title": "Объявление Авито 8368280501",
       "severity": "medium",
       "code": "low_contact_conversion",
-      "message": "За период: 148 просмотров и 1 контактов; конверсия 0.68%.",
+      "message": "За период: 124 просмотров и 1 контактов; конверсия 0.81%.",
       "recommendation": "Проверить соответствие цены рынку, первые фотографии, заголовок, полноту характеристик и понятность условий доставки. Сравнивать одинаковые по длительности периоды."
     },
     {
@@ -9389,21 +9388,13 @@
       "title": "Объявление Авито 8014898241",
       "severity": "high",
       "code": "low_contact_conversion",
-      "message": "За период: 63 просмотров и 0 контактов; конверсия 0.00%.",
+      "message": "За период: 69 просмотров и 0 контактов; конверсия 0.00%.",
       "recommendation": "Проверить соответствие цены рынку, первые фотографии, заголовок, полноту характеристик и понятность условий доставки. Сравнивать одинаковые по длительности периоды."
     }
   ],
-  "new_recommendations": [
-    {
-      "source": "avito",
-      "item_id": "8014898241",
-      "title": "Объявление Авито 8014898241",
-      "severity": "high",
-      "code": "low_contact_conversion",
-      "message": "За период: 63 просмотров и 0 контактов; конверсия 0.00%.",
-      "recommendation": "Проверить соответствие цены рынку, первые фотографии, заголовок, полноту характеристик и понятность условий доставки. Сравнивать одинаковые по длительности периоды."
-    }
+  "new_recommendations": [],
+  "warnings": [
+    "Магазин: Could not download store XML feed"
   ],
-  "warnings": [],
   "notices": []
 }
