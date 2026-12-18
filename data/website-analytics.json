@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-17T10:00:01.883Z",
-  "period": "Последние 28 дней: 2026-11-19 — 2026-12-16",
+  "generated_at": "2026-12-18T10:00:24.946Z",
+  "period": "Последние 28 дней: 2026-11-20 — 2026-12-17",
   "sources": [
     {
       "id": "gsc",
       "name": "Google Search Console",
       "status": "unavailable",
-      "error": "MCP error -32001: Request timed out"
+      "error": "MCP-сервер не ответил за 15 секунд"
     },
     {
       "id": "yandex",
       "name": "Яндекс Вебмастер и Метрика",
       "status": "ok",
-      "updated_at": "2026-12-17T10:00:43.219Z"
+      "updated_at": "2026-12-18T10:00:58.164Z"
     },
     {
       "id": "bing",
       "name": "Bing Webmaster Tools",
-      "status": "ok",
-      "updated_at": "2026-12-17T10:00:47.099Z"
+      "status": "unavailable",
+      "error": "MCP-сервер не ответил за 15 секунд"
     },
     {
       "id": "clarity",
       "name": "Microsoft Clarity",
       "status": "ok",
-      "updated_at": "2026-12-17T10:00:58.359Z"
+      "updated_at": "2026-12-18T10:01:46.540Z"
     }
   ],
   "metrics": {
-    "visits": 23495,
-    "users": 21296
+    "visits": 23007,
+    "users": 20858
   },
   "top_queries": [],
   "top_pages": [],
   "recommendations": [],
   "notes": [
     "Данные разных поисковых систем и систем аналитики не суммируются. Отсутствующие показатели не заменяются нулями.",
-    "Для статистики Яндекс Вебмастера используется период с задержкой 7 дней: 2026-11-12 — 2026-12-09.",
-    "Microsoft Clarity: {\"query\":\"Aggregates for non-bot sessions over the last 28 days (2026/11/19 to 2026/12/17) including total sessions, total users, total page views, average session duration, and percentages of dead clicks, rage clicks, quick backs, and excessive scrolling.\",\"data\":[{\"TotalSessions\":21551,\"TotalUsers\":19525,\"TotalPageViews\":24604,\"AvgSessionDurationInSeconds\":177.23,\"DeadClickPercent\":9.1,\"RageClickPercent\":0.13,\"QuickbackPercent\":1.36,\"ExcessiveScrollPercent\":0}],\"dataErrorType\":0}",
-    "Сравнение с предыдущим сохранённым снимком (2026-12-16): visits -510, users -445"
+    "Для статистики Яндекс Вебмастера используется период с задержкой 7 дней: 2026-11-13 — 2026-12-10.",
+    "Microsoft Clarity: {\"query\":\"Aggregates for non-bot sessions over the last 28 days (from '2026/11/20' to '2026/12/18'), including total sessions, total users, total page views, average session duration, and percentages of dead clicks, rage clicks, quick backs, and excessive scrolling.\",\"data\":[{\"TotalSessions\":21014,\"TotalUsers\":19044,\"TotalPageViews\":21044,\"AvgSessionDurationInSeconds\":177.28,\"DeadClickPercent\":9.09,\"RageClickPercent\":0.12,\"QuickbackPercent\":1.33,\"ExcessiveScrollPercent\":0}],\"dataErrorType\":0}",
+    "Сравнение с предыдущим сохранённым снимком (2026-12-17): visits -488, users -438"
   ]
 }
