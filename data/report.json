@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:41:07.400935+00:00",
+  "generated_at": "2026-12-30T12:56:45.104835+00:00",
   "sources": [
     "store",
     "avito_items",
@@ -11,8 +11,8 @@
     "avito_stats": "fresh"
   },
   "store_products_count": 1528,
-  "avito_items_count": 482,
-  "avito_stats_count": 475,
+  "avito_items_count": 478,
+  "avito_stats_count": 471,
   "recommendations": [
     {
       "source": "store",
@@ -139,16 +139,6 @@
       "item_id": "532638469",
       "title": "Демпферная лента 10 мм. * 20 м.",
       "url": "https://stroy-materiali-24.ru/product/demfernaya-lenta?variant_id=532638469",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532642149",
-      "title": "Клей для паркета ARTELIT",
-      "url": "https://stroy-materiali-24.ru/product/kley-dlya-parketa-artelit?variant_id=532642149",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -726,6 +716,36 @@
     },
     {
       "source": "store",
+      "item_id": "532640687",
+      "title": "Краб Кнауф",
+      "url": "https://stroy-materiali-24.ru/product/krab-knauf?variant_id=532640687",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532640650",
+      "title": "Грунт Церезит. СТ17. 10л.",
+      "url": "https://stroy-materiali-24.ru/product/grunt-tserst17?variant_id=532640650",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532641348",
+      "title": "Профиль направляющий ПН 100х40 КНАУФ",
+      "url": "https://stroy-materiali-24.ru/product/profil-10040-knauf?variant_id=532641348",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
       "item_id": "532639603",
       "title": "Кирпич М-150",
       "url": "https://stroy-materiali-24.ru/product/kirpich-m-150?variant_id=532639603",
@@ -866,79 +886,9 @@
     },
     {
       "source": "store",
-      "item_id": "532639155",
-      "title": "Изоспан А (70м2).",
-      "url": "https://stroy-materiali-24.ru/product/izospan-a?variant_id=532639155",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532640663",
-      "title": "Пеноплекс Комфорт, 100 мм.",
-      "url": "https://stroy-materiali-24.ru/product/penopleks-10?variant_id=532640663",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532640667",
-      "title": "Мешки Полиэтиленовые 240л (10 шт).",
-      "url": "https://stroy-materiali-24.ru/product/meshki-polietelen-240l?variant_id=532640667",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532640672",
-      "title": "Пеноплекс Комфорт, 30 мм.",
-      "url": "https://stroy-materiali-24.ru/product/penopleks-3?variant_id=532640672",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532640682",
-      "title": "Ковш накидной.",
-      "url": "https://stroy-materiali-24.ru/product/kovsh?variant_id=532640682",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532642250",
-      "title": "Фанера ФСФ шлифованная 20*1220*2440 мм ГОСТ (3/4)",
-      "url": "https://stroy-materiali-24.ru/product/fanera-fsf-shlifovannaya-2112202440-mm-gost-34?variant_id=532642250",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532640708",
-      "title": "ПГП Кнауф 80*500*667мм. влагостойкий",
-      "url": "https://stroy-materiali-24.ru/product/pgp-vlaga?variant_id=532640708",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532640736",
-      "title": "Суперпластификатор С-3 Гермес. 10 л.",
-      "url": "https://stroy-materiali-24.ru/product/plastifikator?variant_id=532640736",
+      "item_id": "532642149",
+      "title": "Клей для паркета ARTELIT",
+      "url": "https://stroy-materiali-24.ru/product/kley-dlya-parketa-artelit?variant_id=532642149",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -1096,6 +1046,16 @@
     },
     {
       "source": "store",
+      "item_id": "566802011",
+      "title": "Саморезы по металлу 3,5х25",
+      "url": "https://stroy-materiali-24.ru/product/samorezy-po-metallu-35h25?variant_id=566802011",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
       "item_id": "566095130",
       "title": "Скотч двусторонний 30 м.",
       "url": "https://stroy-materiali-24.ru/product/skotch-dvustoronniy-30-m?variant_id=566095130",
@@ -1136,16 +1096,6 @@
     },
     {
       "source": "store",
-      "item_id": "564574743",
-      "title": "Краска дорожная АК - 511 Бриц Черная 25кг",
-      "url": "https://stroy-materiali-24.ru/product/kraska-dorozhnaya-ak-511-brits-25kg-chernaya?variant_id=564574743",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
       "item_id": "566800507",
       "title": "Саморезы по металлу 3,5х35",
       "url": "https://stroy-materiali-24.ru/product/samorezy-po-metallu-35h35?variant_id=566800507",
@@ -1166,9 +1116,9 @@
     },
     {
       "source": "store",
-      "item_id": "566801069",
-      "title": "Саморезы по металлу 3,5х51",
-      "url": "https://stroy-materiali-24.ru/product/samorezy-po-metallu-435h51?variant_id=566801069",
+      "item_id": "532638485",
+      "title": "Ванночка Кювета 330*350 мм.",
+      "url": "https://stroy-materiali-24.ru/product/vannochka-240?variant_id=532638485",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -1176,9 +1126,9 @@
     },
     {
       "source": "store",
-      "item_id": "572536879",
-      "title": "Малярный флизелин \"Wellton Fliz\" WF85 85 г/м2 1х25м.",
-      "url": "https://stroy-materiali-24.ru/product/malyarnyy-flizelin-wellton-fliz-wf85-85-gm2-1h25m?variant_id=572536879",
+      "item_id": "566801069",
+      "title": "Саморезы по металлу 3,5х51",
+      "url": "https://stroy-materiali-24.ru/product/samorezy-po-metallu-435h51?variant_id=566801069",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -1196,29 +1146,9 @@
     },
     {
       "source": "store",
-      "item_id": "532640650",
-      "title": "Грунт Церезит. СТ17. 10л.",
-      "url": "https://stroy-materiali-24.ru/product/grunt-tserst17?variant_id=532640650",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "566206039",
-      "title": "Правило алюминиевое трапеция. 1 м.",
-      "url": "https://stroy-materiali-24.ru/product/pravilo-alyuminievoe-trapetsiya-1-m?variant_id=566206039",
-      "severity": "medium",
-      "code": "short_description",
-      "message": "Описание содержит 76 символов; минимум по правилу проекта — 80.",
-      "recommendation": "Дополнить описание назначением, материалом, размерами, совместимостью и условиями продажи только подтверждёнными данными."
-    },
-    {
-      "source": "store",
-      "item_id": "566206039",
-      "title": "Правило алюминиевое трапеция. 1 м.",
-      "url": "https://stroy-materiali-24.ru/product/pravilo-alyuminievoe-trapetsiya-1-m?variant_id=566206039",
+      "item_id": "532642265",
+      "title": "Фанера ФСФ шлифованная 4*1220*2440 мм ГОСТ (3/4)",
+      "url": "https://stroy-materiali-24.ru/product/fanera-fsf-shlifovannaya-412202440-mm-gost-34?variant_id=532642265",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -1266,9 +1196,9 @@
     },
     {
       "source": "store",
-      "item_id": "571947415",
-      "title": "Техноэласт акустик супер. 4 мм. 10 м2.",
-      "url": "https://stroy-materiali-24.ru/product/tehnoelast-akustik-super-4-mm-10-m2?variant_id=571947415",
+      "item_id": "532643035",
+      "title": "Гипсокартон КНАУФ (KNAUF) ГКЛ 12.5*1200*2500 мм",
+      "url": "https://stroy-materiali-24.ru/product/gipsokarton-knauf-gkl-12512002500-mm?variant_id=532643035",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -1276,9 +1206,9 @@
     },
     {
       "source": "store",
-      "item_id": "532641348",
-      "title": "Профиль направляющий ПН 100х40 КНАУФ",
-      "url": "https://stroy-materiali-24.ru/product/profil-10040-knauf?variant_id=532641348",
+      "item_id": "571947415",
+      "title": "Техноэласт акустик супер. 4 мм. 10 м2.",
+      "url": "https://stroy-materiali-24.ru/product/tehnoelast-akustik-super-4-mm-10-m2?variant_id=571947415",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -1339,6 +1269,126 @@
       "item_id": "568049632",
       "title": "Стержень-удлинитель Stayer телескопический для валиков 2,0 м.",
       "url": "https://stroy-materiali-24.ru/product/sterzhen-udlinitel-stayer-teleskopicheskiy-dlya-valikov-20-m?variant_id=568049632",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532639155",
+      "title": "Изоспан А (70м2).",
+      "url": "https://stroy-materiali-24.ru/product/izospan-a?variant_id=532639155",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532640663",
+      "title": "Пеноплекс Комфорт, 100 мм.",
+      "url": "https://stroy-materiali-24.ru/product/penopleks-10?variant_id=532640663",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532640667",
+      "title": "Мешки Полиэтиленовые 240л (10 шт).",
+      "url": "https://stroy-materiali-24.ru/product/meshki-polietelen-240l?variant_id=532640667",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532640672",
+      "title": "Пеноплекс Комфорт, 30 мм.",
+      "url": "https://stroy-materiali-24.ru/product/penopleks-3?variant_id=532640672",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532640682",
+      "title": "Ковш накидной.",
+      "url": "https://stroy-materiali-24.ru/product/kovsh?variant_id=532640682",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532642250",
+      "title": "Фанера ФСФ шлифованная 20*1220*2440 мм ГОСТ (3/4)",
+      "url": "https://stroy-materiali-24.ru/product/fanera-fsf-shlifovannaya-2112202440-mm-gost-34?variant_id=532642250",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532640708",
+      "title": "ПГП Кнауф 80*500*667мм. влагостойкий",
+      "url": "https://stroy-materiali-24.ru/product/pgp-vlaga?variant_id=532640708",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "532640736",
+      "title": "Суперпластификатор С-3 Гермес. 10 л.",
+      "url": "https://stroy-materiali-24.ru/product/plastifikator?variant_id=532640736",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "564574743",
+      "title": "Краска дорожная АК - 511 Бриц Черная 25кг",
+      "url": "https://stroy-materiali-24.ru/product/kraska-dorozhnaya-ak-511-brits-25kg-chernaya?variant_id=564574743",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "572536879",
+      "title": "Малярный флизелин \"Wellton Fliz\" WF85 85 г/м2 1х25м.",
+      "url": "https://stroy-materiali-24.ru/product/malyarnyy-flizelin-wellton-fliz-wf85-85-gm2-1h25m?variant_id=572536879",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "566206039",
+      "title": "Правило алюминиевое трапеция. 1 м.",
+      "url": "https://stroy-materiali-24.ru/product/pravilo-alyuminievoe-trapetsiya-1-m?variant_id=566206039",
+      "severity": "medium",
+      "code": "short_description",
+      "message": "Описание содержит 76 символов; минимум по правилу проекта — 80.",
+      "recommendation": "Дополнить описание назначением, материалом, размерами, совместимостью и условиями продажи только подтверждёнными данными."
+    },
+    {
+      "source": "store",
+      "item_id": "566206039",
+      "title": "Правило алюминиевое трапеция. 1 м.",
+      "url": "https://stroy-materiali-24.ru/product/pravilo-alyuminievoe-trapetsiya-1-m?variant_id=566206039",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -1519,16 +1569,6 @@
       "item_id": "573514330",
       "title": "Карта дорожная 2 м. * 0.5 м. с ячейками 50 * 50 мм. Т3",
       "url": "https://stroy-materiali-24.ru/product/karta-dorozhnaya-2-metra-05-metra-s-yacheykami-50-50-mm-t3?variant_id=573514330",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "566802011",
-      "title": "Саморезы по металлу 3,5х25",
-      "url": "https://stroy-materiali-24.ru/product/samorezy-po-metallu-35h25?variant_id=566802011",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -3686,26 +3726,6 @@
     },
     {
       "source": "store",
-      "item_id": "532640687",
-      "title": "Краб Кнауф",
-      "url": "https://stroy-materiali-24.ru/product/krab-knauf?variant_id=532640687",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532643035",
-      "title": "Гипсокартон КНАУФ (KNAUF) ГКЛ 12.5*1200*2500 мм",
-      "url": "https://stroy-materiali-24.ru/product/gipsokarton-knauf-gkl-12512002500-mm?variant_id=532643035",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
       "item_id": "532642333",
       "title": "Фанера ламинированная 15*1500*3000 мм.",
       "url": "https://stroy-materiali-24.ru/product/fanera-laminirovannaya-1515003000-mm?variant_id=532642333",
@@ -3716,29 +3736,9 @@
     },
     {
       "source": "store",
-      "item_id": "532642265",
-      "title": "Фанера ФСФ шлифованная 4*1220*2440 мм ГОСТ (3/4)",
-      "url": "https://stroy-materiali-24.ru/product/fanera-fsf-shlifovannaya-412202440-mm-gost-34?variant_id=532642265",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
       "item_id": "532641033",
       "title": "Лезвия сменные 18 мм.",
       "url": "https://stroy-materiali-24.ru/product/lezviya-mal?variant_id=532641033",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "532638485",
-      "title": "Ванночка Кювета 330*350 мм.",
-      "url": "https://stroy-materiali-24.ru/product/vannochka-240?variant_id=532638485",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -7356,6 +7356,56 @@
     },
     {
       "source": "store",
+      "item_id": "604857313",
+      "title": "Наливной пол универсальный 4000 Ветонит. 20 кг.",
+      "url": "https://stroy-materiali-24.ru/product/nalivnoy-pol-universalnyy-4000-vetonit-20-kg?variant_id=604857313",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "580809632",
+      "title": "Профиль потолочный направляющий. Албес. 27*28*3000 мм.",
+      "url": "https://stroy-materiali-24.ru/product/profil-potolochnyy-napravlyayuschiy-albes-27283000-mm?variant_id=580809632",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "580808175",
+      "title": "Профиль потолочный Албес Hard ПП 60*27*3000 мм.",
+      "url": "https://stroy-materiali-24.ru/product/profil-potolochnyy-albes-hard-pp-60h27x3000-mm?variant_id=580808175",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "593196377",
+      "title": "Клей KIM TEC 92 для декора. белый. 280 мл.",
+      "url": "https://stroy-materiali-24.ru/product/kley-kim-tec-92-dlya-dekora-belyy-280-ml?variant_id=593196377",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
+      "item_id": "590406278",
+      "title": "Клей для укладки плитки Литокол SUPERFLEX K77. 25 кг.",
+      "url": "https://stroy-materiali-24.ru/product/kley-dlya-ukladki-plitki-litokol-superflex-k77-25-kg?variant_id=590406278",
+      "severity": "medium",
+      "code": "few_images",
+      "message": "Изображений: 1; ориентир — не менее 2.",
+      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
+    },
+    {
+      "source": "store",
       "item_id": "632750237",
       "title": "Профильная труба 60*40*3 мм.",
       "url": "https://stroy-materiali-24.ru/product/profilnaya-truba-60403-mm?variant_id=632750237",
@@ -7509,56 +7559,6 @@
       "item_id": "580983120",
       "title": "Фанера ФСФ 9*1500*3000 мм. (ГОСТ 4/4)",
       "url": "https://stroy-materiali-24.ru/product/fanera-fsf-915003000-mm-gost-44?variant_id=580983120",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "590406278",
-      "title": "Клей для укладки плитки Литокол SUPERFLEX K77. 25 кг.",
-      "url": "https://stroy-materiali-24.ru/product/kley-dlya-ukladki-plitki-litokol-superflex-k77-25-kg?variant_id=590406278",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "604857313",
-      "title": "Наливной пол универсальный 4000 Ветонит. 20 кг.",
-      "url": "https://stroy-materiali-24.ru/product/nalivnoy-pol-universalnyy-4000-vetonit-20-kg?variant_id=604857313",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "580809632",
-      "title": "Профиль потолочный направляющий. Албес. 27*28*3000 мм.",
-      "url": "https://stroy-materiali-24.ru/product/profil-potolochnyy-napravlyayuschiy-albes-27283000-mm?variant_id=580809632",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "580808175",
-      "title": "Профиль потолочный Албес Hard ПП 60*27*3000 мм.",
-      "url": "https://stroy-materiali-24.ru/product/profil-potolochnyy-albes-hard-pp-60h27x3000-mm?variant_id=580808175",
-      "severity": "medium",
-      "code": "few_images",
-      "message": "Изображений: 1; ориентир — не менее 2.",
-      "recommendation": "Добавить фотографии товара, упаковки и важных деталей. Не использовать изображения, не соответствующие товару."
-    },
-    {
-      "source": "store",
-      "item_id": "593196377",
-      "title": "Клей KIM TEC 92 для декора. белый. 280 мл.",
-      "url": "https://stroy-materiali-24.ru/product/kley-kim-tec-92-dlya-dekora-belyy-280-ml?variant_id=593196377",
       "severity": "medium",
       "code": "few_images",
       "message": "Изображений: 1; ориентир — не менее 2.",
@@ -9020,21 +9020,11 @@
       "title": "Объявление Авито 8390446123",
       "severity": "high",
       "code": "low_contact_conversion",
-      "message": "За период: 30 просмотров и 0 контактов; конверсия 0.00%.",
+      "message": "За период: 31 просмотров и 0 контактов; конверсия 0.00%.",
       "recommendation": "Проверить соответствие цены рынку, первые фотографии, заголовок, полноту характеристик и понятность условий доставки. Сравнивать одинаковые по длительности периоды."
     }
   ],
-  "new_recommendations": [
-    {
-      "source": "avito",
-      "item_id": "8390446123",
-      "title": "Объявление Авито 8390446123",
-      "severity": "high",
-      "code": "low_contact_conversion",
-      "message": "За период: 30 просмотров и 0 контактов; конверсия 0.00%.",
-      "recommendation": "Проверить соответствие цены рынку, первые фотографии, заголовок, полноту характеристик и понятность условий доставки. Сравнивать одинаковые по длительности периоды."
-    }
-  ],
+  "new_recommendations": [],
   "warnings": [],
   "notices": []
 }
